@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+    <teiHeader>
+
+        <fileDesc>
+
+            <titleStmt>
+                <title>Lista di entità nominate per i testi codificati in COVerLeSS: le organizzazioni</title>
+
+                <respStmt>
+                    <resp>Conversione TEI P5 a cura di</resp>
+                    <name xml:id="VB">Valentina Bachi</name>
+                </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+                <edition n="1">Digital edition - <date when="2026-06">June 2026</date></edition>
+
+                <respStmt>
+                    <resp>Digital edition project coordinated by</resp>
+                    <name xml:id="DS">Daria Spampinato</name>
+                    <name xml:id="ADS">Antonio Di Silvestro</name>
+                </respStmt>
+
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name resp="#DS">Daria Spampinato</name>
+                    <name xml:id="LM">Laura Mazzagufo</name>
+                    <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+                    <name xml:id="DB">Denise Bruno</name>
+                </respStmt>
+
+                <funder>NextGenerationEU</funder>
+                <funder>Ministero dell'Università e della Ricerca</funder>
+                <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+                <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+                <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+
+            </editionStmt>
+
+            <publicationStmt>
+
+                <authority ref="coverlessListOrganization.xml#ISTC">
+                    CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche
+                </authority>
+
+                <authority ref="coverlessListOrganization.xml#UniCT">
+                    Università di Catania
+                </authority>
+
+                <date when="2025">2025</date>
+
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">
+                        CC BY-NC 4.0
+                    </licence>
+                </availability>
+
+                <idno type="filename">coverlessListOrganization.xml</idno>
+
+            </publicationStmt>
+
+            <sourceDesc>
+
+                <listOrg xml:id="indice_organizzazioni">
+
+                    <!-- Hachette -->
+
+                    <org xml:id="hachette">
+
+                        <orgName>Hachette</orgName>
+
+                        <desc>
+                            Casa editrice francese fondata da Louis Hachette.
+                        </desc>
+
+                        <location>
+                            <country>Francia</country>
+                            <settlement type="city">Parigi</settlement>
+                        </location>
+
+                        <note source="https://www.hachette.com/en/key-dates/">
+                            <p>
+                                Hachette è una storica casa editrice francese
+                                fondata da Louis Hachette a Parigi nel 1826,
+                                inizialmente attraverso l'acquisizione della
+                                libreria Brédif, situata nelle vicinanze
+                                della Sorbona. Nel 1846 venne costituita
+                                la società L. Hachette et Compagnie,
+                                che contribuì allo sviluppo dell'attività
+                                editoriale e alla progressiva affermazione
+                                dell'impresa nel panorama librario francese.
+
+                                Nel corso del tempo Hachette si è trasformata
+                                in uno dei principali gruppi editoriali
+                                internazionali, riunendo numerose case
+                                editrici e marchi specializzati in diversi
+                                settori della produzione libraria.
+
+                                Émile Zola iniziò a lavorare presso la casa editrice
+                                nel 1862, dopo il ritorno a Parigi,
+                                svolgendo un'attività che precedette
+                                l'affermazione della sua carriera letteraria.
+                            </p>
+                        </note>
+
+                    </org>
+
+                    <!-- C. Bignami e C. -->
+
+                    <org xml:id="bignami">
+
+                        <orgName>C. Bignami e C.</orgName>
+
+                        <note>
+                            <p>
+                                Casa editrice indicata nel testo come
+                                responsabile della pubblicazione del volume
+                                citato nella nota relativa al
+                                <title>Florilegio della Farfalla</title>.
+                            </p>
+                        </note>
+
+                    </org>
+
+                    <!-- Charpentier & Comp. editori -->
+
+                    <org xml:id="charpentier">
+
+                        <orgName>Charpentier &amp; Comp. editori</orgName>
+
+                        <note>
+                            <p>
+                                Casa editrice parigina guidata da Georges Charpentier,
+                                editore di riferimento di Émile Zola e dei principali
+                                autori del Naturalismo francese. Pubblicò l'edizione
+                                in volume de L'Assommoir nel 1877, menzionata
+                                nell'intestazione bibliografica della recensione.
+                            </p>
+                        </note>
+
+                    </org>
+
+                </listOrg>
+
+            </sourceDesc>
+
+        </fileDesc>
+
+    </teiHeader>
+
+    <text>
+        <body>
+            <p>
+                Questo file contiene la lista delle organizzazioni,
+                delle case editrici e delle altre entità organizzative
+                identificate nei testi codificati per il progetto
+                COVerLeSS.
+            </p>
+        </body>
+    </text>
+
+</TEI>

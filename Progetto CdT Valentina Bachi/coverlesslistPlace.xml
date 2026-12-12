@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+    <teiHeader>
+
+        <fileDesc>
+
+            <titleStmt>
+                <title>Lista di entità nominate per i testi codificati in COVerLeSS: i luoghi</title>
+
+                <respStmt>
+                    <resp>Conversione TEI P5 a cura di</resp>
+                    <name xml:id="LG">Livia Giorni</name>
+                </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+                <edition n="1">Digital edition - <date when="2026-06">June 2026</date></edition>
+
+                <respStmt>
+                    <resp>Digital edition project coordinated by</resp>
+                    <name xml:id="DS">Daria Spampinato</name>
+                    <name xml:id="ADS">Antonio Di Silvestro</name>
+                </respStmt>
+
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name resp="#DS">Daria Spampinato</name>
+                    <name xml:id="LM">Laura Mazzagufo</name>
+                    <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+                    <name xml:id="DB">Denise Bruno</name>
+                </respStmt>
+
+                <funder>NextGenerationEU</funder>
+                <funder>Ministero dell'Università e della Ricerca</funder>
+                <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+                <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+                <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+
+                <authority ref="coverlessListOrganization.xml#ISTC">
+                    CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche
+                </authority>
+
+                <authority ref="coverlessListOrganization.xml#UniCT">
+                    Università di Catania
+                </authority>
+
+                <date when="2025">2025</date>
+
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">
+                        CC BY-NC 4.0
+                    </licence>
+                </availability>
+
+                <idno type="filename">coverlessListPlace.xml</idno>
+
+            </publicationStmt>
+
+            <sourceDesc>
+
+                <listPlace xml:id="indice_luoghi">
+
+                    <!-- Austria -->
+
+                    <place xml:id="autriche">
+
+                        <placeName>Autriche</placeName>
+
+                        <location>
+                            <country>Austria</country>
+                        </location>
+
+                        <note>
+                            <p>
+                                Denominazione francese dell'Austria, paese dell'Europa
+                                centrale. Il territorio austriaco è caratterizzato
+                                prevalentemente da ambienti alpini e da una lunga
+                                tradizione storico-culturale legata alla monarchia
+                                asburgica. Nel contesto del progetto, il riferimento
+                                compare nel componimento poetico
+                                <title>À une demoiselle allemande</title>.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Milano -->
+
+                    <place xml:id="milano">
+
+                        <placeName>Milano</placeName>
+
+                        <location>
+                            <country>Italia</country>
+                            <region>Lombardia</region>
+                            <settlement type="city">Milano</settlement>
+                        </location>
+
+                        <note source="https://www.italia.it/en/lombardy/milan/guide-history-facts">
+                            <p>
+                                Città della Lombardia e principale centro economico,
+                                finanziario e culturale dell'Italia settentrionale.
+                                Le sue origini risalgono all'insediamento celtico
+                                di Mediolanum, fondato intorno al 590 a.C.
+                                Durante l'età romana assunse un ruolo politico
+                                fondamentale, diventando capitale dell'Impero
+                                romano d'Occidente dal 286 al 402 d.C.
+                                Nel corso dei secoli Milano si affermò come
+                                importante centro commerciale, artistico e
+                                culturale, sviluppando un patrimonio architettonico
+                                che comprende monumenti medievali, rinascimentali
+                                e moderni.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Galleria -->
+
+                    <place xml:id="galleria">
+
+                        <placeName>Galleria</placeName>
+
+                        <note>
+                            <p>
+                                Spazio architettonico indicato nel testo come luogo
+                                nel quale passeggiano le donne. Il termine
+                                "galleria" può riferirsi a un ambiente coperto
+                                destinato al passaggio e alla circolazione delle
+                                persone, spesso caratterizzato dalla presenza
+                                di negozi e attività commerciali.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Parigi -->
+
+                    <place xml:id="parigi">
+
+                        <placeName>Parigi</placeName>
+
+                        <location>
+                            <country>Francia</country>
+                            <region>Île-de-France</region>
+                            <settlement type="city">Parigi</settlement>
+                        </location>
+
+                        <note source="https://www.larousse.fr/encyclopedie/personnage/wd/150676">
+                            <p>
+                                Capitale della Francia, situata nella parte
+                                settentrionale del paese e attraversata dal fiume
+                                Senna. La città costituisce uno dei principali
+                                centri europei della cultura, della letteratura,
+                                dell'arte e della vita intellettuale.
+                                Nel corso dell'Ottocento Parigi fu caratterizzata
+                                da profonde trasformazioni urbanistiche e sociali,
+                                tra cui i grandi interventi di rinnovamento
+                                promossi durante il Secondo Impero.
+                                La città occupa un ruolo importante nella biografia
+                                di Émile Zola: lo scrittore vi nacque nel 1840
+                                e vi trascorse diversi periodi della propria
+                                giovinezza, tornando nel 1858 insieme alla madre.
+                                Qui iniziò inoltre la sua attività professionale
+                                presso la casa editrice Hachette nel 1862.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Place du Panthéon -->
+
+                    <place xml:id="placePantheon">
+
+                        <placeName>Place du Panthéon</placeName>
+
+                        <location>
+                            <country>Francia</country>
+                            <region>Île-de-France</region>
+                            <settlement type="city">Parigi</settlement>
+                        </location>
+
+                        <note>
+                            <p>
+                                Piazza situata nel Quartiere Latino di Parigi,
+                                nel V arrondissement, sulla Montagne Sainte-
+                                Geneviève. Prende il nome dal Panthéon, monumento
+                                neoclassico originariamente concepito come chiesa
+                                dedicata a Santa Genoveffa e successivamente
+                                destinato a mausoleo delle personalità illustri
+                                della storia francese.
+                                La piazza si trova in un'area caratterizzata
+                                da importanti istituzioni culturali e universitarie,
+                                tra cui la Sorbona e la Bibliothèque Sainte-Geneviève.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Trieste -->
+
+                    <place xml:id="TS">
+
+                        <placeName>Trieste</placeName>
+
+                        <location>
+                            <country>Italia</country>
+                            <region>Friuli-Venezia Giulia</region>
+                            <settlement type="city">Trieste</settlement>
+                        </location>
+
+                        <note source="https://www.italia.it/en/friuli-venezia-giulia/trieste/guide-history-facts">
+                            <p>
+                                Città del Friuli-Venezia Giulia, situata
+                                nell'Italia nord-orientale, affacciata sul
+                                golfo omonimo e vicina al confine con la Slovenia.
+                                Il suo sviluppo storico è strettamente legato
+                                alla posizione geografica di frontiera e
+                                ai rapporti commerciali e culturali tra
+                                l'Europa centrale e il Mediterraneo.
+                                Antico insediamento romano con il nome di
+                                Tergeste, Trieste divenne un importante porto
+                                commerciale dopo la proclamazione del porto
+                                franco nel 1719 da parte dell'imperatore
+                                Carlo VI. Durante il XIX secolo conobbe
+                                una significativa espansione economica
+                                sotto il dominio asburgico.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- Rue de la Fouvre -->
+
+                    <place xml:id="rueDeLaFouvre">
+
+                        <placeName>Rue de la Fouvre</placeName>
+
+                        <location>
+                            <country>Francia</country>
+                            <region>Île-de-France</region>
+                            <settlement type="city">Parigi</settlement>
+                        </location>
+
+                        <note>
+                            <p>
+                                Via indicata nel testo come sede del deposito
+                                nel quale Émile Zola trova impiego durante
+                                la fase giovanile della sua vita parigina.
+                                Il riferimento è collegato alla condizione
+                                economica precaria dello scrittore e alle
+                                prime esperienze lavorative affrontate
+                                dopo il ritorno a Parigi.
+                            </p>
+                        </note>
+
+                    </place>
+
+                    <!-- La Morgue -->
+
+                    <place xml:id="morgue" type="real">
+
+                        <placeName>La Morgue</placeName>
+
+                        <note>
+                            <p>
+                                Storico obitorio pubblico di Parigi situato sull'Île de la Cité,
+                                dove venivano esposti i cadaveri non identificati per il
+                                riconoscimento. Nella recensione è richiamata insieme alle
+                                sale dell'ospedale come spazio emblematico in cui si compiono
+                                gli esiti tragici e degenerativi del romanzo di Zola.
+                            </p>
+                        </note>
+
+                    </place>
+
+                </listPlace>
+
+            </sourceDesc>
+
+        </fileDesc>
+
+    </teiHeader>
+
+    <text>
+        <body>
+            <p>
+                Questo file contiene la lista dei luoghi geografici,
+                degli spazi urbani e degli ambienti significativi
+                identificati nei testi codificati per il progetto
+                COVerLeSS.
+            </p>
+        </body>
+    </text>
+
+</TEI>

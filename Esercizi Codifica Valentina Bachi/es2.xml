@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--- Scrivere e fare il check di un xml non opportunamente annidato -->
+
+<biblioteca>
+    <libro>
+        <autore>Mario Rossi
+    </libro>
+    </autore>
+</biblioteca>

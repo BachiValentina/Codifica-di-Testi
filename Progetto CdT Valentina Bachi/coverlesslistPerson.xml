@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Lista di entità nominate per i testi codificati in COVerLeSS: le persone</title>
+                <respStmt>
+                    <resp>Compilazione e ricerca biografica a cura di</resp>
+                    <name xml:id="VB">Valentina Bachi</name>
+                </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+                <edition n="1">Digital edition - <date when="2026-06">June 2026</date></edition>
+                <respStmt>
+                    <resp>Digital edition project coordinated by</resp>
+                    <name xml:id="DS">Daria Spampinato</name>
+                    <name xml:id="ADS">Antonio Di Silvestro</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name resp="#DS">Daria Spampinato</name>
+                    <name xml:id="LM">Laura Mazzagufo</name>
+                    <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+                    <name xml:id="DB">Denise Bruno</name>
+                </respStmt>
+                <funder>NextGenerationEU</funder>
+                <funder>Ministero dell'Università e della Ricerca</funder>
+                <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+                <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+                <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+                <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+                <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+                <date when="2025">2025</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+                </availability>
+                <idno type="filename">coverlessListPerson.xml</idno>
+            </publicationStmt>
+
+            <sourceDesc>
+                <listPerson xml:id="ListPerson">
+
+                    <!-- Autori e collaboratori -->
+
+                    <person xml:id="n_Corazzini">
+                        <persName>
+                            <forename>N.</forename>
+                            <surname>Corazzini</surname>
+                        </persName>
+                        <note>
+                            <p>Firma presente nel testo in corrispondenza del dialogo di apertura, nel quale compare il personaggio del marchese De Cardenas.</p>
+                        </note>
+                    </person>
+
+                    <person xml:id="filippoTurati">
+                        <persName type="real" role="author">
+                            <forename>Filippo</forename>
+                            <surname>Turati</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1857-11-26">26 novembre 1857</date>
+                            <placeName>Canzo</placeName>
+                        </birth>
+                        <death>
+                            <date when="1932-03-29">29 marzo 1932</date>
+                            <placeName>Parigi</placeName>
+                        </death>
+                        <note source="https://www.treccani.it/enciclopedia/filippo-turati_%28Dizionario-Biografico%29/">
+                            <p>Politico, giornalista e poeta italiano. Si laureò in giurisprudenza a Bologna nel 1877 e frequentò durante la giovinezza gli ambienti della Scapigliatura milanese, collaborando con diverse riviste letterarie. Fu tra i principali esponenti del socialismo italiano e tra i fondatori del Partito Socialista Italiano nel 1892. Nel testo firma la poesia in lingua francese <title>À une demoiselle allemande</title>, nella quale affronta il tema della lontananza amorosa e della sofferenza sentimentale.</p>
+                        </note>
+                    </person>
+
+                    <person xml:id="donRisorius">
+                        <persName>
+                            <addName type="pseudonym">Don Risorius</addName>
+                        </persName>
+                        <note>
+                            <p>Firma umoristica presente in calce al dialogo iniziale dedicato al quadro di Roberto Fontana. L'autore conclude il proprio intervento con una composizione in versi dal tono scherzoso e allusivo. Non è stata accertata l'identità anagrafica dietro la firma.</p>
+                        </note>
+                    </person>
+
+                    <!-- Intellettuali e filosofi citati -->
+
+                    <person xml:id="montesquieu">
+                        <persName type="real">
+                            <forename>Charles-Louis</forename>
+                            <nameLink>de</nameLink>
+                            <surname>Secondat</surname>
+                            <roleName>barone di La Brède e di Montesquieu</roleName>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1689-01-18">18 gennaio 1689</date>
+                            <placeName>La Brède</placeName>
+                        </birth>
+                        <death>
+                            <date when="1755-02-10">10 febbraio 1755</date>
+                            <placeName>Parigi</placeName>
+                        </death>
+                        <note source="https://www.treccani.it/enciclopedia/montesquieu-charles-louis-de-secondat-barone-di-la-brede-e-di_%28Enciclopedia-Italiana%29/">
+                            <p>Filosofo, giurista e pensatore politico francese dell'Illuminismo. Fu autore delle <title>Lettres persanes</title> (1721) e dell'opera <title>De l'esprit des lois</title> (1748), nella quale sviluppò importanti riflessioni sulle istituzioni politiche e sulla separazione dei poteri. Nell'articolo dedicato al Verismo viene citato un passo delle <title>Lettres persanes</title>, precisamente la lettera XVIII, relativo alla percezione della purezza e dell'impurità e al ruolo dei sensi nella valutazione delle cose.</p>
+                        </note>
+                    </person>
+
+                    <!-- Artisti e pittori -->
+
+                    <person xml:id="canova">
+                        <persName type="real">
+                            <forename>Antonio</forename>
+                            <surname>Canova</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1757-11-01">1 novembre 1757</date>
+                            <placeName>Possagno</placeName>
+                        </birth>
+                        <death>
+                            <date when="1822-10-13">13 ottobre 1822</date>
+                            <placeName>Venezia</placeName>
+                        </death>
+                        <note source="https://www.treccani.it/enciclopedia/antonio-canova_%28Enciclopedia-Italiana%29/">
+                            <p>Scultore e pittore italiano, considerato uno dei massimi esponenti del Neoclassicismo. Formatosi inizialmente a Possagno, proseguì la propria formazione artistica a Venezia e successivamente a Roma, dove sviluppò uno stile caratterizzato dall'ideale classico di bellezza, equilibrio e armonia delle forme. Tra le sue opere più celebri si ricordano <title>Amore e Psiche</title>, <title>Le Tre Grazie</title> e <title>Paolina Borghese come Venere vincitrice</title>. Nel testo viene richiamato attraverso il riferimento alle Grazie, utilizzate come immagine della perfezione e della grazia delle forme artistiche.</p>
+                        </note>
+                    </person>
+
+                    <person xml:id="robertoFontana">
+                        <persName type="real">
+                            <forename>Roberto</forename>
+                            <surname>Fontana</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1844-04-10">10 aprile 1844</date>
+                            <placeName>Milano</placeName>
+                        </birth>
+                        <death>
+                            <date when="1907-11-25">25 novembre 1907</date>
+                            <placeName>Milano</placeName>
+                        </death>
+                        <note source="https://www.treccani.it/enciclopedia/roberto-fontana_%28Dizionario-Biografico%29/">
+                            <p>Pittore e incisore italiano. Nato a Milano, frequentò l'Accademia di belle arti di Brera, dove studiò incisione e pittura. Si dedicò inizialmente alla pittura di soggetto storico, avvicinandosi successivamente alla rappresentazione di scene di genere, paesaggi e ritratti. La sua produzione artistica fu influenzata dall'ambiente della Scapigliatura milanese e in particolare dalla pittura di Tranquillo Cremona. Tra le sue opere si ricordano <title>Ispezione alla persona della fidanzata. Costume russo</title>, <title>Esopo racconta le sue favole alle ancelle di Xanto</title> e <title>Mater amabilis</title>. Nel testo viene menzionato come autore del quadro esposto nella vetrina dei Rizzi.</p>
+                        </note>
+                    </person>
+
+                    <!-- Famiglie menzionate -->
+
+                    <person xml:id="rizzi">
+                        <persName>
+                            <surname>Rizzi</surname>
+                        </persName>
+                        <note>
+                            <p>Famiglia dei Rizzi, menzionata nel dialogo iniziale in relazione alla vetrina nella quale è esposto il quadro di Roberto Fontana. Non sono disponibili ulteriori informazioni per identificare i componenti della famiglia.</p>
+                        </note>
+                    </person>
+
+                    <!-- Scrittori e letterati -->
+
+                    <person xml:id="emilioZola">
+                        <persName type="real" role="author">
+                            <forename>Émile</forename>
+                            <surname>Zola</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1840-04-02">2 aprile 1840</date>
+                            <placeName>Parigi</placeName>
+                        </birth>
+                        <death>
+                            <date when="1902-09-29">29 settembre 1902</date>
+                            <placeName>Parigi</placeName>
+                        </death>
+                        <note source="https://www.treccani.it/enciclopedia/emile-zola_%28Enciclopedia-Italiana%29/">
+                            <p>Scrittore, giornalista e critico d'arte francese, principale teorico e rappresentante del Naturalismo. Figlio dell'ingegnere veneziano Francesco Zola e della francese Émilie Aubert, trascorse parte dell'infanzia ad Aix-en-Provence, dove si trasferì con la famiglia nel 1843. Dopo la morte del padre, avvenuta nel 1847, affrontò insieme alla madre difficoltà economiche. Tornato a Parigi, interruppe gli studi e trovò un modesto impiego presso la casa editrice Hachette nel 1862. La sua produzione letteraria comprende il ciclo dei <title>Rougon-Macquart</title>, un ampio progetto narrativo dedicato alla rappresentazione della società francese del Secondo Impero attraverso l'osservazione delle condizioni sociali, economiche e psicologiche dei personaggi. Nel testo viene narrato un episodio della sua giovinezza parigina, relativo alla povertà e alle difficoltà affrontate prima dell'affermazione letteraria.</p>
+                        </note>
+                    </person>
+
+                    <person xml:id="victorHugo">
+                        <persName type="real">
+                            <forename>Victor</forename>
+                            <surname>Hugo</surname>
+                        </persName>
+                        <sex>M</sex>
+                        <birth>
+                            <date when="1802-02-26">26 febbraio 1802</date>
+                            <placeName>Besançon</placeName>
+                        </birth>
+                        <death>
+                            <date when="1885-05-22">22 maggio 1885</date>
+                            <placeName>Parigi</placeName>
+                        </death>
+                        <note source="https://poets.org/poet/victor-hugo">
+                            <p>Poeta, romanziere e drammaturgo francese, tra i principali rappresentanti del Romanticismo europeo. Autore di importanti opere letterarie, tra cui <title>Notre-Dame de Paris</title> (1831) e <title>Les Misérables</title> (1862). La sua produzione comprende poesia, narrativa e teatro ed è caratterizzata da una forte attenzione ai temi sociali, politici e morali. Nel testo viene ricordato come modello e ideale poetico di Émile Zola durante la giovinezza dello scrittore.</p>
+                        </note>
+                    </person>
+
+                    <!-- Personaggi e figure nominate -->
+
+                    <person xml:id="deCardenas">
+                        <persName type="fictional">
+                            <nameLink>De</nameLink>
+                            <surname>Cardenas</surname>
+                        </persName>
+                        <note>
+                            <p>Personaggio di finzione presentato con il titolo di marchese nel dialogo firmato da N. Corrazzini. Nel brano intrattiene una conversazione ironica e provocatoria con il narratore, che allude alle sue vicende sentimentali e al rischio rappresentato dalle granate.</p>
+                        </note>
+                    </person>
+
+                    <person xml:id="sophie">
+                        <persName type="fictional">
+                            <forename>Sophie</forename>
+                        </persName>
+                        <note>
+                            <p>Figura femminile nominata nella poesia in lingua francese <title>À une demoiselle allemande</title> di Filippo Turati. È la destinataria del componimento, nel quale il soggetto poetico esprime la propria sofferenza per la lontananza e la perdita della persona amata.</p>
+                        </note>
+                    </person>
+
+                    <!-- Gervasia -->
+
+                    <person xml:id="gervasia">
+
+                        <persName type="fictional">Gervasia (Gervaise Macquart) </persName>
+
+                        <note>
+                            <p>
+                                Protagonista del romanzo L'Assommoir di Émile Zola
+                                e figura centrale del riassunto della trama riportato nella
+                                recensione su La Farfalla. Operaia lavandaia a Parigi,
+                                viene prima abbandonata da Lantier, poi sposa l'operaio Couprau
+                                e infine precipita nel degrado e nell'alcolismo.
+                            </p>
+                        </note>
+
+                    </person>
+
+                    <!-- Lantier -->
+
+                    <person xml:id="lantier">
+
+                        <persName type="fictional">Lantier</persName>
+
+                        <note>
+                            <p>
+                                Personaggio del romanzo L'Assommoir di Émile Zola,
+                                menzionato nella sintesi della vicenda. Seduce e abbandona
+                                Gervasia all'inizio della storia, per poi rientrare nella
+                                sua vita quando la famiglia cade in difficoltà economica,
+                                contribuendo al suo progressivo declino morale e sociale.
+                            </p>
+                        </note>
+
+                    </person>
+
+                    <!-- Couprau -->
+
+                    <person xml:id="couprau">
+
+                        <persName type="fictional">Couprau (Coupeau)</persName>
+
+                        <note>
+                            <p>
+                                Marito di Gervasia nel riassunto della trama proposto
+                                dalla recensione (nel romanzo originale di Émile Zola il
+                                cognome è Coupeau). Operaio inizialmente affettuoso
+                                e laborioso, dopo un infortunio e una lunga convalescenza
+                                finisce per cedere all'alcolismo e all'assenzio.
+                            </p>
+                        </note>
+
+                    </person>
+
+                    <!-- Autore non identificato -->
+
+                    <person xml:id="ignoto">
+                        <persName type="real">Autore ignoto</persName>
+                        <note>
+                            <p>Identificativo utilizzato per articoli e contributi non firmati o dei quali non è stato possibile individuare l'autore. Nel materiale esaminato può essere associato al testo biografico dedicato a Émile Zola, che non presenta una firma autoriale esplicita nel brano trascritto.</p>
+                        </note>
+                    </person>
+
+                </listPerson>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+    <text>
+        <body>
+            <p>Questo file contiene la lista delle persone codificate per il progetto COVerLeSS.</p>
+        </body>
+    </text>
+</TEI>

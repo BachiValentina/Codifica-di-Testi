@@ -1,0 +1,822 @@
+<!DOCTYPE HTML>
+<html xmlns:tei="http://www.tei-c.org/ns/1.0" lang="it">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>La Farfalla — Edizione Digitale</title>
+      <style>
+                    * { box-sizing: border-box; }
+                    html { scroll-behavior: smooth; }
+                    body { margin: 0; padding: 0; background: #f1f1f1; color: #222; font-family: Georgia, "Times New Roman", serif; }
+
+                    /* HEADER */
+                    header { background: #9b8b72; color: white; padding: 24px 35px; }
+                    header h1 { margin: 0 0 8px 0; font-size: 30px; font-weight: normal; }
+                    .sottotitolo-header { font-size: 13px; letter-spacing: 1.5px; color: #ddd; margin-bottom: 22px; }
+                    .sottotitolo-header span { padding: 0 5px; }
+                    .autore { margin-bottom: 18px; color: #ddd; font-size: 15px; }
+
+                    /* LEGENDA */
+                    .legenda { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; background: white; color: #222; margin-top: 15px; padding: 12px 15px; border-radius: 6px; }
+                    .legenda-titolo { font-weight: bold; margin-right: 6px; }
+                    .legenda-item { padding: 5px 10px; border-radius: 4px; font-size: 14px; }
+                    .legenda-persona { background: #ffe0e0; color: #9b1c1c; }
+                    .legenda-luogo { background: #dff0ff; color: #075985; }
+                    .legenda-org { background: #e5f5df; color: #27632a; }
+                    .legenda-opera { background: #fff1cc; color: #8a5a00; }
+                    .legenda-straniero { background: #eadcff; color: #6036a3; }
+
+                    /* CONTENITORE */
+                    .contenitore { width: 100%; max-width: 1700px; margin: 0 auto; padding: 25px; display: flex; gap: 25px; align-items: flex-start; }
+
+                    /* FACSIMILE */
+                    .facsimile { width: 28%; max-width: 500px; flex-shrink: 0; background: white; padding: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.15); position: sticky; top: 20px; }
+                    .facsimile img { display: block; width: 100%; height: auto; margin-bottom: 10px; }
+                    .didascalia { padding: 8px 4px 2px 4px; color: #666; text-align: center; font-size: 13px; }
+
+                    /* TESTO */
+                    .testo { width: 72%; min-width: 0; background: white; padding: 25px; box-shadow: 0 2px 8px rgba(0,0,0,.10); }
+                    .colonne { display: flex; align-items: flex-start; gap: 20px; }
+                    .colonna-sinistra, .colonna-destra { width: 50%; min-width: 0; }
+                    .colonna-sinistra { padding-right: 18px; border-right: 1px solid #ccc; }
+                    .colonna-destra { padding-left: 2px; }
+                    .testo-singolo { max-width: 900px; margin: 0 auto; }
+
+                    /* BLOCCHI TESTUALI */
+                    .blocco { margin: 0 0 40px 0; }
+
+                    /* RIGHE */
+                    .riga { display: block; margin: 0; padding: 0; min-height: 0.3em; line-height: 0.5; }
+                    .linea-testo { display: block; margin-bottom: 2px; }
+                    .linea-rientrata { display: inline-block; margin-left: 25px; }
+
+                    /* TITOLO */
+                    .titolo-sezione { display: block; width: 100%; text-align: center; margin: 0 0 15px 0; font-size: 20px; font-weight: bold; }
+                    .gothic { font-family: "Old English Text MT", "UnifrakturCook", "Fraktur", serif; }
+                    .titolo-sezione.titolo-grande { font-size: 35px; letter-spacing: 15px; }
+                    .titolo-large { font-size: 1.8em; letter-spacing: 2px; text-align: center; margin-top: 25px; border-top: 2px solid #333; padding-top: 10px; }
+
+                    /* PARAGRAFI BIBLIOGRAFIA */
+                    .paragrafo-biblio { text-align: left; text-indent: 0; margin-bottom: 20px; padding-left: 20px; line-height: 1.4; }
+                    .testo-corsivo { font-style: italic; }
+                    .sezione-separatore { text-align: center; font-size: 1.2em; margin: 15px 0; color: #555; }
+
+                    /* ENTITÀ */
+                    .persona, .luogo, .organizzazione, .opera { padding: 1px 3px; border-radius: 3px; cursor: pointer; }
+                    .persona { background: #ffe0e0; color: #9b1c1c; }
+                    .luogo { background: #dff0ff; color: #075985; }
+                    .organizzazione { background: #e5f5df; color: #27632a; }
+                    .opera { background: #fff1cc; color: #8a5a00; }
+                    .straniero { color: #6036a3; }
+                    .corsivo { font-style: italic; }
+                    .titolo-opera { font-style: normal !important; font-weight: bold; }
+                    p.indent { text-indent: 1.5em; }
+                    p.indent > span.riga:first-child { display: inline !important; }
+
+                    /* FORME ORIGINALI E NORMALIZZATE (BIBLIOGRAFIA) */
+                    .choice { position: relative; display: inline-block; cursor: help; }
+                    .choice .orig {
+                        display: inline;
+                        text-decoration: underline;
+                        text-decoration-style: dotted;
+                        text-decoration-color: #a68b6a;
+                        text-underline-offset: 3px;
+                    }
+                    .choice .reg {
+                        display: none;
+                        position: absolute;
+                        bottom: 135%;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        z-index: 10;
+                        padding: 5px 9px;
+                        background: #f5f0e7;
+                        color: #594a3c;
+                        border: 1px solid #d8cbb8;
+                        border-radius: 3px;
+                        font-size: 0.85em;
+                        font-style: italic;
+                        white-space: nowrap;
+                        box-shadow: 0 3px 8px rgba(50, 35, 20, 0.10);
+                    }
+                    .choice:hover .reg { display: block; }
+
+                    /* ABBREVIAZIONI ED ESPANSIONI (BIBLIOGRAFIA) */
+                    .abbreviation { position: relative; display: inline-block; cursor: help; }
+                    .abbreviation .abbr { font-style: italic; border-bottom: 1px dotted #a68b6a; }
+                    .abbreviation .expan {
+                        display: none;
+                        position: absolute;
+                        bottom: 135%;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        z-index: 10;
+                        padding: 5px 9px;
+                        background: #f5f0e7;
+                        color: #594a3c;
+                        border: 1px solid #d8cbb8;
+                        border-radius: 3px;
+                        font-size: 0.85em;
+                        font-style: normal;
+                        white-space: nowrap;
+                        box-shadow: 0 3px 8px rgba(50, 35, 20, 0.10);
+                    }
+                    .abbreviation:hover .expan { display: block; }
+
+                    /* NUMERO PAGINA */
+                    .numero-pagina { display: block; text-align: center; margin-bottom: 20px; font-size: 14px; color: #555; }
+
+                    /* SEPARATORI GRAFICI */
+                    .separatore { text-align: center; margin: 8px 0; font-size: 13px; letter-spacing: 2px; color: #333; }
+                    .separatore-documenti { border: none; border-top: 3px solid #9b8b72; max-width: 1100px; margin: 60px auto; }
+
+                    /* POPUP */
+                    .overlay { display: none; position: fixed; z-index: 999; inset: 0; background: rgba(0,0,0,.45); }
+                    .info-box { display: none; position: fixed; z-index: 1000; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 430px; max-width: 90%; max-height: 75vh; overflow-y: auto; background: white; padding: 25px; border-radius: 8px; box-shadow: 0 5px 30px rgba(0,0,0,.35); }
+                    .info-box h3 { margin: 0 0 15px 0; color: #333; }
+                    .info-box p { line-height: 1.5; margin: 0 0 10px 0; }
+                    .chiudi { float: right; cursor: pointer; font-size: 22px; font-weight: bold; color: #555; }
+
+                    /* POESIE */
+                    .poem { font-style: italic; margin-top: 10px; }
+                    .stanza { display: block; margin-bottom: 25px; }
+                    .verse { display: block; margin: 0; text-align: left; font-size: 14px; }
+
+                    /* CAPOLETTERA */
+                    .dropcap { float: left; font-size: 50px; line-height: 40px; margin-right: 8px; }
+                    .dropcap-grande { float: left; font-size: 80px; line-height: 70px; margin-right: 8px; }
+
+                    /* NOTE */
+                    .notes { font-style: normal; font-size: 12px; margin-top: 15px; }
+                    .note { margin-bottom: 10px; }
+
+                    /* ELEMENTI GRAFICI */
+                    .graphic { text-align: center; margin: 25px 0; }
+                    .graphic img { max-width: 50%; height: auto; display: block; margin: 0 auto; }
+                    .graphic figcaption { max-width: 75%; margin: 12px auto 0; padding-top: 9px; border-top: 1px solid #ddd; color: #888; font-family: Georgia, serif; font-size: 12px; font-style: italic; line-height: 1.6; text-align: center; }
+                    .ornament { text-align: center; margin: 8px 0 12px 0; }
+                    .rule { border-top: 1px solid black; margin: 20px 0; }
+                    .byline { text-align: right; margin-top: 10px; margin-bottom: 10px; }
+
+                    /* PRESENTAZIONE DELLA RIVISTA */
+                    .presentazione-rivista { max-width: 1100px; margin: 30px auto 35px; padding: 25px 35px; background-color: #faf9f6; border-left: 3px solid #9b8b72; }
+                    .presentazione-rivista h2 { font-family: Georgia, serif; font-size: 23px; font-weight: normal; margin: 0 0 18px 0; color: #333; }
+                    .presentazione-rivista p { font-size: 15px; line-height: 1.8; text-align: justify; color: #444; margin-bottom: 16px; }
+
+                    /* TITOLO DELLA SINGOLA PAGINA */
+                    .titolo-documento { max-width: 1100px; margin: 35px auto 30px; padding: 20px 35px; border-bottom: 1px solid #ccc; }
+                    .etichetta-documento { font-size: 11px; letter-spacing: 2px; color: #95846b; }
+                    .titolo-documento h2 { font-family: Georgia, serif; font-size: 30px; font-weight: normal; margin: 12px 0; color: #333; }
+                    .autore-documento { font-size: 14px; color: #666; }
+                </style>
+   </head>
+   <body>
+      <header>
+         <h1>La Farfalla</h1>
+         <div class="sottotitolo-header">
+            Periodico fondato da Angelo Sommaruga
+            <span>·</span>
+            1876
+            </div>
+      </header>
+      <section class="presentazione-rivista">
+         <h2>La rivista</h2>
+         <p>
+            Fondata a Cagliari da Angelo Sommaruga,
+            <em>La Farfalla</em> fu pubblicata per la prima
+            volta il 27 febbraio 1876, con periodicità
+            quindicinale. Si presentava ai lettori come una
+            rivista «semplice, pulita, senza fregi e senza
+            fronzoli», caratterizzata da un'impostazione
+            grafica essenziale e quasi del tutto priva di
+            quegli elementi decorativi che avrebbero
+            contraddistinto le riviste successive.
+            </p>
+         <p>
+            Tra i principali collaboratori figuravano,
+            oltre a Giarelli, autore della maggior parte
+            degli articoli, Ottone Bacaredda, Felice
+            Cameroni, Paolo Valera, Ferdinando Fontana,
+            Cesario Testa, Domenico Milelli e Remigio Zena.
+            </p>
+         <p>
+            Nel 1877 Sommaruga si trasferì nuovamente
+            a Milano, portando con sé la rivista.
+            Il primo numero milanese, pubblicato il
+            30 settembre dello stesso anno, presentava
+            una nuova veste grafica, anticipatrice dello
+            stile Liberty: la testata era arricchita da
+            un disegno di Tranquillo Cremona, raffigurante
+            una graziosa fanciulla, inserito tra le prime
+            due lettere del titolo.
+            </p>
+      </section>
+      <section class="titolo-documento"><span class="etichetta-documento">
+            PAGINA OGGETTO DELL'EDIZIONE DIGITALE
+            </span><h2>Verismo</h2>
+         <div class="autore-documento"><strong>Autore:</strong> Autore ignoto</div>
+         <div class="legenda"><span class="legenda-titolo">Legenda:</span><span class="legenda-item legenda-persona">Persona</span><span class="legenda-item legenda-luogo">Luogo</span><span class="legenda-item legenda-org">Organizzazione</span><span class="legenda-item legenda-opera">Opera / pubblicazione</span><span class="legenda-item legenda-straniero">Lingua straniera</span></div>
+      </section>
+      <div class="contenitore">
+         <div class="facsimile"><img src="Farfalla_1879_0_10_10_113.tif" alt="Facsimile - Verismo"><div class="didascalia">
+               Facsimile della pagina originale.
+               </div>
+         </div>
+         <div class="testo">
+            <div class="colonne">
+               <div class="colonna-sinistra">
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>—Ben tornato, caro marchese..... State bene?
+                        <span class="riga"></span>Che avete fatto? Siete caduto?
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>—Sì, da un legno…mi rispose con un'occhiata
+                        <span class="riga"></span>fulminea.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Sbagliava però, era un legno che invece era ca-
+                        <span class="riga"></span>duto addosso a lui.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>—Ho proprio piacere d'incontrarvi, continuò
+                        <span class="riga"></span>in fretta. Scusate però se non mi trattengo….. ma
+                        <span class="riga"></span>sono aspettato… da una persona che si spazienti-
+                        <span class="riga"></span>sce facilmente…
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>—Ah, non vi disturbate per me... Conosco le
+                        <span class="riga"></span>sue abitudini, gli risposi sorridendo. Ma se avrete
+                        <span class="riga"></span>la precauzione di tenerla lontana dalle granate…..
+                        <span class="riga"></span>forse si modererà…
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>—Signore, cosa volete dire? … mi gridò <span class="persona" onclick="mostraInfoPersona('deCardenas')">De
+                           <span class="riga"></span>Cardenas</span> punto sul viso.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>—Nulla… Quello che ho detto… Via, via, si-
+                        <span class="riga"></span>gnor <span class="persona" onclick="mostraInfoPersona('deCardenas')">de Cardenas</span>, affrettatevi; tardare, lo so per
+                        <span class="riga"></span>esperienza, potrebbe esser pericoloso… Non vi adon-
+                        <span class="riga"></span>tate non mi fate gli occhiacci… Santo Dio, voi
+                        <span class="riga"></span>avete un sistema per perdere, io ne ho uno per
+                        <span class="riga"></span>donare. In verità questa volta trovo preferibile il
+                        <span class="riga"></span>mio… Buona sera, marchese. Non vi trattenete per
+                        <span class="riga"></span>carità!
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>E così dicendo lo lasciai, con un sorriso di pro-
+                        <span class="riga"></span>fonda commiserazione.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Disgraziato, non ha altro scampo che la fuga!
+                        </p>
+                     <div class="byline">
+                        <span class="riga"></span><span class="persona" onclick="mostraInfoPersona('n_Corazzini')"><span class="corsivo">N. Corazzini.</span></span>
+                        </div>
+                  </div>
+                  <div class="blocco">
+                     <h2 class="titolo-sezione">
+                        <span class="riga"></span>FLORILEGIO DELLA FARFALLA
+                        </h2>
+                     <div class="ornament"><span>✦✦✦</span></div>
+                     <p class="indent corsivo ">
+                        <span class="riga"></span>È aperto il concorso al volume 3.º, carta, tipi
+                        <span class="riga"></span>e formato degli antecedenti, su questo soggetto:
+                        <span class="riga"></span><span class="titolo-opera">Fisiologia dell'adulterio</span>.
+                        </p>
+                     <p class="indent corsivo ">
+                        <span class="riga"></span>Presentare il manoscritto al Consiglio dei Tre
+                        <span class="riga"></span>prima del 31 ottobre. Il lavoro prescelto sarà pre-
+                        <span class="riga"></span>miato con una corona di fiori d'arancio, con un
+                        <span class="riga"></span>biglietto da cento lire, ed una buona réclame.
+                        </p>
+                  </div>
+                  <div class="blocco"><span class="titolo-sezione gothic">
+                        <span class="riga"></span>À une demoiselle allemande
+                        </span><div class="ornament"><span>✦✦✦</span></div>
+                     <div class="stanza">
+                        <div class="verse"><span class="riga"></span><span class="dropcap">P</span>ourquoi ne viens-tu pas, pourquoi donc, ma chérie,</div>
+                        <div class="verse"><span class="riga"></span>Toi dont j'entends encor les pleurs et le serment?</div>
+                        <div class="verse"><span class="riga"></span>N'as-tu donc entendu que c'est moi qui supplie,</div>
+                        <div class="verse"><span class="riga"></span>Que c'est mon cœur brisé qui t'appelle en pleurant?</div>
+                     </div>
+                     <div class="stanza">
+                        <div class="verse"><span class="riga"></span>Serait-ce qu'en <span class="luogo" onclick="mostraInfoLuogo('autriche')">Autriche</span> on oublie aisément?</div>
+                        <div class="verse"><span class="riga"></span>Ou, Madame, avec moi jouait la comédie?</div>
+                        <div class="verse"><span class="riga"></span>Ou peut-être <span class="persona" onclick="mostraInfoPersona('sophie')">Sophie</span>, être doux et charmant,</div>
+                        <div class="verse"><span class="riga"></span>N'était-elle qu'un rêve ou bien qu'une utopie?</div>
+                     </div>
+                     <div class="stanza">
+                        <div class="verse"><span class="riga"></span>Si ma belle santé du moins n'était pas morte</div>
+                        <div class="verse"><span class="riga"></span>Oh! je serais moins lâche et dirais: que m'importe?</div>
+                        <div class="verse"><span class="riga"></span>Mais je suis malheureux, mais je m'efforce en vain</div>
+                     </div>
+                     <div class="stanza">
+                        <div class="verse"><span class="riga"></span>Et demande, éperdu, à l'azur, à la terre</div>
+                        <div class="verse"><span class="riga"></span>La seule aumône, hélas! qui reste à ma misère:</div>
+                        <div class="verse"><span class="riga"></span>Haleine de ta bouche ou papier de ta main.</div>
+                     </div>
+                     <div class="byline">
+                        <span class="riga"></span><span class="persona" onclick="mostraInfoPersona('filippoTurati')"><span class="corsivo">Filippo Turati.</span></span>
+                        </div>
+                  </div>
+               </div>
+               <div class="colonna-destra">
+                  <div class="blocco">
+                     <h2 class="titolo-sezione titolo-grande">
+                        <span class="riga"></span>VERISMO *)
+                        </h2>
+                     <div class="ornament"><span>✦✦✦</span></div>
+                     <p class="">
+                        <span class="riga"></span><span class="dropcap">N</span>oi dobbiamo dunque lavare i fogli dei nostri
+                        <span class="riga"></span>libri d'olio di cedro, e profumarli di scorza di
+                        <span class="riga"></span>limone, come anticamente facevasi delle pergamene
+                        <span class="riga"></span>e dei papiri per preservarli dalla corruzione. Ma
+                        <span class="riga"></span>siamo corrotti noi, o le cose nostre? E siete pro-
+                        <span class="riga"></span>prio voi che la fotografia dell'ingenua natura scon-
+                        <span class="riga"></span>ciate col nome di <span class="corsivo">corruzione</span>?  Io non ammetto
+                        <span class="riga"></span>un'impurità preconcetta, aborigena. 
+                        «Parmi che le
+                        <span class="riga"></span>cose non siano per sé medesime né pure, né im-
+                        <span class="riga"></span>pure. Non posso concepire alcuna qualità inerente
+                        <span class="riga"></span>al soggetto che possa renderle tali. La melma non
+                        <span class="riga"></span>ci sembra sudicia che per la ragione ch’essa ferisce
+                        <span class="riga"></span>la nostra vista od alcun altro dei nostri sensi, ma
+                        <span class="riga"></span>non è punto più sporca dell’oro o del diamante…. 
+                        <span class="riga"></span>I sensi devono essere i soli giudici della purità o
+                        <span class="riga"></span>dell'impurità delle cose **).» E se il nostro olfatto,
+                        <span class="riga"></span>educato al vagabondaggio degli <span class="corsivo straniero">estaminet</span>, dei sa-
+                        <span class="riga"></span>lotti e delle bettole; esperto del gelsomino dei <span class="corsivo straniero">bou-
+                           <span class="riga"></span>doir</span>, e del basilico fiorente nei cocci del sesto da-
+                        <span class="riga"></span>vanzale; se il naso nostro enciclopedico non s'ar-
+                        <span class="riga"></span>riccia a certi odori che fanno fremere e starnutare
+                        <span class="riga"></span>d'indignazione il vostro naso esclusivo;  se le no-
+                        <span class="riga"></span>stre mani sono mani anatomiche, mentre voi non
+                        <span class="riga"></span>deponete mai i guanti che per buttarceli al viso dopo
+                        <span class="riga"></span>sputato; se noi siamo curiosi di tutto vedere e sa-
+                        <span class="riga"></span>pere, mentre voi non volete vedere che i vostri co-
+                        <span class="riga"></span>modi, e sapere i vostri elogi;  se noi siamo ineso-
+                        <span class="riga"></span>rabili nello scrutinio dell'universo, mentre voi lo
+                        <span class="riga"></span>siete nell'esazione del fitto, gusto per gusto, idea-
+                        <span class="riga"></span>listi, è questione di maggioranza. <span class="corsivo straniero">Non est dispu-
+                           <span class="riga"></span>tandum</span>. Io sono ottimista in questa faccenda, e
+                        <span class="riga"></span>credo che d’<span class="corsivo">impuro</span> non vi sia che qualche <span class="corsivo">S</span> nella
+                        <span class="riga"></span>grammatica.
+                        </p>
+                     <figure class="graphic"><img src="vignetta.tif" alt="Vignetta raffigurante una figura intera di un uomo panciuto di profilo verso sinistra, vestito con abito a falde scuro, calzoni aderenti e scarpe con fibbia, con il braccio proteso in avanti e l'altro dietro la schiena."><figcaption>Vignetta raffigurante una figura intera di un uomo panciuto di profilo verso sinistra,
+                           vestito con abito a falde scuro, calzoni aderenti e scarpe con fibbia, con il braccio
+                           proteso in avanti e l'altro dietro la schiena.</figcaption>
+                     </figure>
+                  </div>
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>Voi avete il vezzo di volervi ad ogni costo in-
+                        <span class="riga"></span>nocenti, di vantarvi custodi del candore inviolato
+                        <span class="riga"></span>e del senso comune, invocando sopra di noi com-
+                        <span class="riga"></span>passione od esecrazione, a vostro talento, per un
+                        <span class="riga"></span>verso, per una riga di puntini, per una strofa che
+                        <span class="riga"></span>danzi nuda come le Grazie del <span class="persona" onclick="mostraInfoPersona('canova')">Canova</span>. Avete
+                        <span class="riga"></span>piantato bravi piuoli e palafitte per separare dalla
+                        <span class="riga"></span>convivenza letteraria la torma delle parole plebee,
+                        <span class="riga"></span>o soggette ad albinaggio, dei vocaboli e delle cose
+                        <span class="riga"></span>che richiamano idee non passate al colatoio della
+                        <span class="riga"></span>mondizia cachettica. Guai se una voce, dalla na-
+                        <span class="riga"></span>scita frequente sul trivio, vi tocca l'incudine delle
+                        </p>
+                  </div>
+                  <div class="notes">
+                     <div class="note">
+                        <span class="riga"></span>*) Dal volume così intitolato di un <span class="corsivo">Lepidottero in aspet-
+                           <span class="riga"></span>tativa</span>, edito da <span class="organizzazione" onclick="mostraInfoOrg('bignami')">C. Bignami e C.</span> (Vol. 1 del <span><span class="corsivo">Florilegio
+                              <span class="riga"></span>della Farfalla</span></span>, L. 1).
+                        </div>
+                     <div class="note">
+                        <span class="riga"></span>**) <span class="persona" onclick="mostraInfoPersona('montesquieu')">MONTESQUIEU</span>, <span class="opera" onclick="mostraInfoBibl('lettresPersanes')"><span class="corsivo">Lettres Persanes</span></span>, XVIII.
+                        </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <hr class="separatore-documenti">
+      <section class="titolo-documento"><span class="etichetta-documento">
+            PAGINA OGGETTO DELL'EDIZIONE DIGITALE
+            </span><h2>Emilio Zola</h2>
+         <div class="autore-documento"><strong>Autore:</strong> Autore ignoto</div>
+         <div class="legenda"><span class="legenda-titolo">Legenda:</span><span class="legenda-item legenda-persona">Persona</span><span class="legenda-item legenda-luogo">Luogo</span><span class="legenda-item legenda-org">Organizzazione</span><span class="legenda-item legenda-opera">Opera / pubblicazione</span><span class="legenda-item legenda-straniero">Lingua straniera</span></div>
+      </section>
+      <div class="contenitore">
+         <div class="facsimile"><img src="Farfalla_1879_0_9_6_65.tif" alt="Facsimile - Emilio Zola"><div class="didascalia">
+               Facsimile della pagina originale.
+               </div>
+         </div>
+         <div class="testo">
+            <div class="colonne">
+               <div class="colonna-sinistra">
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Ma in fin dei fini, chi è questa vostra divi-
+                           <span class="riga"></span>nità? non vi siete per anco presa la briga di far-
+                           <span class="riga"></span>cela conoscere.</q>
+                        
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Chi è? E me lo chiedete? è una fanciulla
+                           <span class="riga"></span>stupenda, un visino incantevole, che vorrei posse-
+                           <span class="riga"></span>dere, per tenermelo sempre dinanzi agli occhi.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Ah... dinanzi agli occhi!</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Sì, proprio dinanzi...</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Via, via, meno sentimentalismo un'altra volta;
+                           <span class="riga"></span>per ora accontentatevi di presentarcela.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Presentarvela? Ma se l'avrete vista le diecine
+                           <span class="riga"></span>di volte, passeggiando in <span class="luogo" onclick="mostraInfoLuogo('galleria')">Galleria</span>!</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Capirete che delle donne in <span class="luogo" onclick="mostraInfoLuogo('galleria')">Galleria</span> ne pas-
+                           <span class="riga"></span>san moltissime, e che appunto perché son troppe
+                           <span class="riga"></span>non si posson guardar tutte; e poi generalmente
+                           <span class="riga"></span>queste bellezze portentose camminano sempre in
+                           <span class="riga"></span>fretta per far spiccare maggiormente la voluttuosa
+                           <span class="riga"></span>elasticità delle forme...</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Ma che elasticità, che forme! quella di cui
+                           <span class="riga"></span>io parlo non si muove mai; è sempre là, coi suoi
+                           <span class="riga"></span>occhioni</q>
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <p class="">
+                        <span class="riga"></span>...... più fulgidi
+                        <span class="riga"></span>Dell'aurea cornice!
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Dell'aurea cornice? Ma spiegatemi un po': di
+                           <span class="riga"></span>chi intendete parlare?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Oh bella, ma del quadro di <span class="persona" onclick="mostraInfoPersona('robertoFontana')">Roberto Fontana</span>
+                           <span class="riga"></span>che è messo in mostra nella vetrina dei <span>Rizzi</span>.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Aaaaah! ... E ci voleva tanto a dirlo prima?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q> Ma credevo d'averlo detto; del resto, non
+                           <span class="riga"></span>convenite anche voi che i miei entusiasmi sono giu-
+                           <span class="riga"></span>stificati?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Veramente, non l'ho guardata che alla sfug-
+                           <span class="riga"></span>gita; ma adesso che me ne avete parlato con tanto
+                           <span class="riga"></span>calore tornerò a vederla e vi darò il mio giudizio.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q> Lo sentirò proprio volentieri.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q> E se fosse sfavorevole?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q> Allora... allora vi dirò che parlate per di-
+                           <span class="riga"></span>spetto.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Per dispetto?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Certamente; perché non potete possederla,
+                           <span class="riga"></span>farla vostra, contemplarla a vostro talento...</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q> In carne o in tela?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>In carne no, non è possibile; m'intendo in
+                           <span class="riga"></span>tela io, avete capito?</q>
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>Siccome compresi che il mio interlocutore era
+                        <span class="riga"></span>offeso dall'ultima risposta, gli sussurrai in un orec-
+                        <span class="riga"></span>chia certe paroline che lo fecero sorridere d'un sor-
+                        <span class="riga"></span>riso significantissimo; e s'allontanò cantarellando
+                        <span class="riga"></span>maliziosamente
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <p class=""> 
+                        <span class="riga"></span>Quegli occhi più fulgidi
+                        <span class="riga"></span>Dell'aurea cornice
+                        <span class="riga"></span>Oh, dimmi se resero
+                        <span class="riga"></span>Un uomo felice!
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>Vorrei poterle dire anche a voi, lettrici amabi-
+                        <span class="riga"></span>lissime, quelle misteriose paroline; ma per ora non
+                        <span class="riga"></span>è possibile; acqua in bocca e zitti. Forse verrà un
+                        <span class="riga"></span>giorno... ma allora le cose saranno mutate e io spero
+                        </p>
+                  </div>
+               </div>
+               <div class="colonna-destra">
+                  <div class="blocco">
+                     <p class="">
+                        <span class="riga"></span>di non esser più a questo mondo per dovervi man-
+                        <span class="riga"></span>tenere questa mia mezza promessa.
+                        </p>
+                     <div class="byline">
+                        <span class="riga"></span>
+                        <span class="persona" onclick="mostraInfoPersona('donRisorius')"><span class="corsivo">Don Risorius</span></span>.
+                        </div>
+                  </div>
+                  <div class="blocco">
+                     <p class="indent ">
+                        <span class="riga"></span>Abbiamo ricevuto il Numero di saggio dell'<span class="opera" onclick="mostraInfoBibl('auroraBoreale')"><span class="corsivo">Aurora</span>
+                           <span class="riga"></span><span class="corsivo">Boreale</span></span>,e le mandiamo un fraterno saluto insieme
+                        <span class="riga"></span>all'augurio di prospera e lunga vita.
+                        </p>
+                  </div>
+                  <div class="blocco">
+                     <h2 class="titolo-sezione">
+                        <span class="riga"></span><span class="persona" onclick="mostraInfoPersona('emilioZola')">EMILIO ZOLA</span>
+                        </h2>
+                     <div class="ornament"><span>✦✦✦</span></div>
+                     <p class="">
+                        <span class="riga"></span><span class="dropcap-grande">S</span>iamo nella <span class="luogo" onclick="mostraInfoLuogo('placePantheon')"><span class="corsivo">Place du Pantheon</span></span> a <span class="luogo" onclick="mostraInfoLuogo('parigi')">Parigi</span>.
+                        <span class="riga"></span>Fa un freddo intenso. Un giovinetto pal-
+                        <span class="riga"></span>lido, dai lunghi capelli neri, s'avvicina ad
+                        <span class="riga"></span>una <span class="straniero"><span class="corsivo">grisette</span></span> del quartiere latino, che lo at-
+                        <span class="riga"></span>tende da un'ora.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>E così?</q> — domanda alla ragazza.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Nulla! Non ho trovato nessun amico.</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>-<q>Ma io non ho fatto colazione e sono le cin-
+                           <span class="riga"></span>que</q>, mormora la <span class="straniero"><span class="corsivo">grisette</span></span>.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Ed io neppure</q>, risponde il giovane dai neri
+                        <span class="riga"></span>capelli.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Allora non si mangia oggi?</q>
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Egli resta un momento pensoso; poscia obbedendo
+                        <span class="riga"></span>ad una subitanea risoluzione, là in mezzo alla piazza
+                        <span class="riga"></span>del <span class="luogo" onclick="mostraInfoLuogo('placePantheon')">Pantheon</span>, con un freddo di dieci gradi, si leva
+                        <span class="riga"></span>la giubba e la porge alla sua compagna, dicendole:
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>- <q>Portala al monte, e compera da pranzo.</q> — E
+                        <span class="riga"></span>così dicendo ritorna alla sua camera in maniche di
+                        <span class="riga"></span>camicia.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Il tempo non conservò il ricordo della <span class="straniero"><span class="corsivo">grisette</span></span>.
+                        <span class="riga"></span>Il giovane era <span class="persona" onclick="mostraInfoPersona('emilioZola')">Emilio Zola</span>.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>A quell'epoca il futuro autore dei <span class="opera" onclick="mostraInfoBibl('rougonMacquart')"><span class="corsivo">Rougon Mac-</span>
+                           <span class="riga"></span><span class="corsivo">quart</span></span> era poeta come tutti i giovani della sua età;
+                        <span class="riga"></span>dal mattino alla sera faceva versi, e <span class="persona" onclick="mostraInfoPersona('victorHugo')">Hugo</span> era il
+                        <span class="riga"></span>suo ideale. Aveva il cervello pieno di entusiasmo ed
+                        <span class="riga"></span>il cuore di speranze.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>A vent'anni non si dubita, si spera tutto. La
+                        <span class="riga"></span>miseria istessa non ha potere sulla giovinezza. Al-
+                        <span class="riga"></span>cuni amici di famiglia s'occupavano di <span class="persona" onclick="mostraInfoPersona('emilioZola')">Zola</span> e gli
+                        <span class="riga"></span>avevano promesso d'impiegarlo. Suo padre, d'origine
+                        <span class="riga"></span>italiana, era nato a <span class="luogo" onclick="mostraInfoLuogo('TS')">Trieste</span>, dove aveva lasciato
+                        <span class="riga"></span>anche come ingegnere eccellenti ricordi. La morte
+                        <span class="riga"></span>lo sorprese in mezzo ai suoi lavori. La liquidazione
+                        <span class="riga"></span>dell'asse paterno e numerosi processi sostenuti dalla
+                        <span class="riga"></span>vedova assorbirono a poco a poco l'eredità.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span><span class="persona" onclick="mostraInfoPersona('emilioZola')">Emilio</span> era venuto a <span class="luogo" onclick="mostraInfoLuogo('parigi')">Parigi</span>, colla madre, per un
+                        <span class="riga"></span>ultimo processo, ultima speranza! Lo perdettero!
+                        <span class="riga"></span><span class="persona" onclick="mostraInfoPersona('emilioZola')">Emilio Zola</span>, obbligato a troncare i suoi studj, si
+                        <span class="riga"></span>trovò senza risorse sul lastrico. Un amico di suo
+                        <span class="riga"></span>padre poté finalmente impiegarlo in un deposito
+                        <span class="riga"></span>nella <span class="luogo" onclick="mostraInfoLuogo('rueDeLaFouvre')"><span class="corsivo">Rue de la Fouvre</span></span>, con uno stipendio di ot-
+                        <span class="riga"></span>tanta lire al mese.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Il pane quotidiano era assicurato, e ciò gli per-
+                        <span class="riga"></span>metteva d'aspettare un impiego promessogli nella
+                        <span class="riga"></span><span class="organizzazione" onclick="mostraInfoOrg('hachette')">casa Hachette</span>.
+                        </p>
+                     <p class="indent ">
+                        <span class="riga"></span>Le occupazioni di <span class="persona" onclick="mostraInfoPersona('emilioZola')">Zola</span> nella casa <span class="organizzazione" onclick="mostraInfoOrg('hachette')">Hachette</span> erano
+                        <span class="riga"></span>più che modeste, era impiegato al magazzino. Oltre
+                        </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <hr class="separatore-documenti">
+      <section class="titolo-documento"><span class="etichetta-documento">
+            PAGINA OGGETTO DELL'EDIZIONE DIGITALE
+            </span><h2>Bibliografia — Emilio Zola. - L'assommoir.</h2>
+      </section>
+      <div class="contenitore">
+         <div class="facsimile"><img src="Farfalla_1877_3_5_40_Bibliografia.tif" alt="Facsimile - Farfalla_1877_3_5_40_Bibliografia.tif"><img src="Farfalla_1877_3_5_41_Bibliografia.tif" alt="Facsimile - Farfalla_1877_3_5_41_Bibliografia.tif"><div class="didascalia">
+               Facsimile delle pagine originali.
+               </div>
+         </div>
+         <div class="testo">
+            <div class="testo-singolo">
+               <div class="sezione-bibliografia"><span class="linea-testo"></span><h3 class="titolo-large">Bibliografia</h3>
+                  <p class="paragrafo-biblio">
+                     <span class="linea-testo"></span><span class="persona" onclick="mostraInfoPersona('emilioZola')">Emilio Zola</span>. — <span class="opera" onclick="mostraInfoBibl('assommoir')">L'assommoir</span>. 
+                     <span class="luogo" onclick="mostraInfoLuogo('parigi')">Paris</span>. <span class="organizzazione" onclick="mostraInfoOrg('charpentier')">Charpentier 
+                        <span class="riga"></span>&amp; Comp. editori</span> <span class="abbreviation"><span class="abbr">L.</span><span class="expan">Lire</span></span> 3,50.
+                     </p>
+                  <p class="paragrafo-biblio">
+                     <br><span class="linea-rientrata"></span>Avete mai <span class="choice"><span class="orig">veduto</span><span class="reg">visto</span></span> un <span class="termine-tecnico">padrone-spazzacamino</span> infe-
+                     <span class="linea-testo"></span>rocire contro lo <span class="termine-tecnico">sgraziato piccino ch'egli ha comprato</span>
+                     <span class="linea-testo"></span>e cui batte regolarmente ogni mattina ed ogni sera?
+                     <br><span class="linea-rientrata"></span>Avete mai visto il <span class="choice"><span class="orig">lenone</span><span class="reg">sfruttatore</span></span> del <span class="choice"><span class="orig">lupanare</span><span class="reg">bordello</span></span> il quale
+                     <span class="linea-testo"></span>schiaffeggia impunemente la <span class="termine-tecnico">miserabile</span> che non ha
+                     <span class="linea-testo"></span><span class="choice"><span class="orig">saputa guadagnare</span><span class="reg">saputo guadagnare</span></span> la sua giornata?
+                     <br><span class="linea-rientrata"></span>Avete mai visto il figlio alzar la mano sulla sua
+                     <span class="linea-testo"></span>vecchia madre, <span class="choice"><span class="orig">vituperando</span><span class="reg">insultando</span></span> i di lei bianchi <span class="choice"><span class="orig">capegli</span><span class="reg">capelli</span></span>
+                     <span class="linea-testo"></span>colle più orrende <span class="choice"><span class="orig">contumelie</span><span class="reg">offese</span></span>...?
+                     <br><span class="linea-rientrata"></span>Ebbene se avete <span class="choice"><span class="orig">veduto</span><span class="reg">visto</span></span> tutto questo; ebbene, allora
+                     <span class="linea-testo"></span>dei tre orrori diversi da voi provati fate un <span class="choice"><span class="orig">orror</span><span class="reg">orrore</span></span>
+                     <span class="linea-testo"></span>solo: e questo orrore, in <span class="termine-tecnico">verità</span> lo vi dico, non sarà
+                     <span class="linea-testo"></span>ancora la millesima parte dell'orrore provato da me
+                     <span class="linea-testo"></span>alla lettura del nuovo <span class="termine-tecnico">romanzo</span> <span class="opera" onclick="mostraInfoBibl('assomoir')"><span class="straniero">L'assommoir</span></span>, testé
+                     <span class="linea-testo"></span>pubblicato da <span class="persona" onclick="mostraInfoPersona('emileZola')">Emilio Zola</span>, il valentissimo <span class="termine-tecnico">caposcuola</span>
+                     <span class="linea-testo"></span>del genere <span class="termine-tecnico">genere realista</span>.
+                     <br><span class="linea-rientrata"></span>Dieci volte ho <span class="choice"><span class="orig">gittato</span><span class="reg">gettato</span></span> via il <span class="termine-tecnico">libro</span>, perchè, qui, al
+                     <span class="linea-testo"></span>cuore, mi sentiva un vero <span class="choice"><span class="orig">dolor</span><span class="reg">dolore</span></span> fisico; e dieci volte
+                     <span class="linea-testo"></span>l'ho ripreso, per quel medesimo senso di acre volontà
+                     <span class="linea-testo"></span>che spinge il ferito a tentare <span class="choice"><span class="orig">coll'</span><span class="reg">con l'</span></span>unghia l'epidermide
+                     <span class="linea-testo"></span>d'una piaga non <span class="choice"><span class="orig">peranco</span><span class="reg">ancora</span></span> cicatrizzata...
+                     </p>
+                  <div class="sezione-separatore">*</div>
+                  <p class="paragrafo-biblio">
+                     <br><span class="linea-rientrata"></span>Vi condenso la favola.
+                     <br><span class="linea-rientrata"></span><span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span> è una bella ragazza; un'operaia di <span class="luogo" onclick="mostraInfoLuogo('parigi')">Parigi</span>,
+                     <span class="linea-testo"></span>una lavandaia. <span class="persona" onclick="mostraInfoPersona('lantier')">Lantier</span> è anche lui un operaio; ma
+                     <span class="linea-testo"></span>un operaio vizioso il quale, essendo bello e ben fatto,
+                     <span class="linea-testo"></span>vive «de' suoi mezzi personali.» Seduce <span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span>,
+                     <span class="linea-testo"></span>le fa fare un paio di <span class="choice"><span class="orig">figliuoli</span><span class="reg">figli</span></span>, <span class="choice"><span class="orig">eppoi</span><span class="reg">e poi</span></span> l'abbandona.
+                     <br><span class="linea-rientrata"></span>Sola, sprovveduta, senza risorse, questa donna
+                     <span class="linea-testo"></span>cerca un porto franco nel matrimonio, e diventa mo-
+                     <span class="linea-testo"></span>glie regolare d'un altro operaio certo <span class="persona" onclick="mostraInfoPersona('couprau')">Couprau</span>, che
+                     <span class="linea-testo"></span>le vuole un bene dell'anima e che la tratta con una
+                     <span class="linea-testo"></span>squisitezza ed un affetto inenarrabili.
+                     <br><span class="linea-rientrata"></span>Vuole sventura che <span class="persona" onclick="mostraInfoPersona('couprau')">Couprau</span> <span class="choice"><span class="orig">ammali</span><span class="reg">si ammali</span></span>. I pochi ri-
+                     <span class="linea-testo"></span>sparmi vanno in fumo: e quando l'ultimo scudo esce
+                     <span class="linea-testo"></span>dalla topaia dell'inferno, vi entra invece <span class="persona" onclick="mostraInfoPersona('lantier')">Lantier</span>,
+                     <span class="linea-testo"></span>fiancheggiato di alcune centinaia di lire.
+                     <br><span class="linea-rientrata"></span>— Vuoi che le godiamo insieme? dice lui alla sua
+                     <span class="linea-testo"></span>antica innamorata.
+                     <br><span class="linea-rientrata"></span>La tentazione è più forte di quella problematica
+                     <span class="linea-testo"></span>virtù femminea di rappezzatura: <span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span> cede e ri-
+                     <span class="linea-testo"></span>torna quella che era prima: la ganza di <span class="persona" onclick="mostraInfoPersona('lantier')">Lantier</span>.
+                     <br><span class="linea-rientrata"></span>Ma, e il marito?
+                     <br><span class="linea-rientrata"></span>Ah! <span class="persona" onclick="mostraInfoPersona('couprau')">Couprau</span>, il marito, che è in convalescenza
+                     <span class="linea-testo"></span>ha bisogno di <span class="choice"><span class="orig">mangiar</span><span class="reg">mangiare</span></span> bene e <span class="choice"><span class="orig">ber</span><span class="reg">bere</span></span> meglio per «ri-
+                     <span class="linea-testo"></span>mettersi in forze». Motivo per cui accetta l'intervento
+                     <span class="linea-testo"></span>nel suo talamo dell'amante, cui domanda un solo cor-
+                     <span class="linea-testo"></span>rispettivo; quello di poter <span class="choice"><span class="orig">ubbriacarsi</span><span class="reg">ubriacarsi</span></span> d'assenzio da
+                     <span class="linea-testo"></span>sera a mattina e da mattina a sera.
+                     <br><span class="linea-rientrata"></span>Creata questa posizione orribile, il romanzo va
+                     <span class="linea-testo"></span>innanzi da sé.
+                     <br><span class="linea-rientrata"></span><span class="persona" onclick="mostraInfoPersona('couprau')">Couprau</span> beve alle spalle dell'amante di sua mo-
+                     <span class="linea-testo"></span>glie e gli fa da mezzano. <span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span> beve e corrompe
+                     <span class="linea-testo"></span>una sua ragazza di quattordici anni. <span class="persona" onclick="mostraInfoPersona('lantier')">Lantier</span> beve,
+                     <span class="linea-testo"></span>ma si stanca alla perfine di <span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span> e fa sua la mo-
+                     <span class="linea-testo"></span>glie d'un vicino di casa.
+                     <br><span class="linea-rientrata"></span>— Ma che cosa vuoi ch'io faccia senza di te? —
+                     <span class="linea-testo"></span>— gli grida un giorno <span class="persona" onclick="mostraInfoPersona('gervasia')">Gervasia</span>.
+                     <br><span class="linea-rientrata"></span>— Non hai di meglio — risponde lui — che ac-
+                     <span class="linea-testo"></span>cettare le profferte d'amore che con tanta insistenza
+                     <span class="linea-testo"></span>ti va facendo il monatto che sta su al terzo piano...
+                     <br><span class="linea-rientrata"></span>E <span class="persona" onclick="mostraInfoPersona('lantier')">Lantier</span> conduce nella stamberga del beccamorti
+                     <span class="linea-testo"></span>l'amorosa di cui vuole ad ogni costo disfarsi.
+                     <br><span class="linea-rientrata"></span>Inutile aggiungere che le catastrofi del romanzo
+                     <span class="linea-testo"></span>vanno a svilupparsi nelle sale dell'ospedale ed in
+                     <span class="linea-testo"></span>quella della <span class="luogo" onclick="mostraInfoLuogo('morgue')">Morgue</span>.
+                     </p>
+                  <div class="sezione-separatore">*</div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div id="overlay" class="overlay" onclick="chiudiInfo()"></div>
+      <div id="infoBox" class="info-box"><span class="chiudi" onclick="chiudiInfo()">×</span><h3 id="infoTitolo"></h3>
+         <div id="infoTesto"></div>
+      </div><script type="text/javascript">
+                    function mostraInfo(titolo, testo) {
+                        document.getElementById("infoTitolo").textContent = titolo;
+                        document.getElementById("infoTesto").innerHTML = testo;
+                        document.getElementById("infoBox").style.display = "block";
+                        document.getElementById("overlay").style.display = "block";
+                    }
+
+                    function caricaLista(file, elemento, id, tipo) {
+                        fetch(file)
+                            .then(function(response) {
+                                if (!response.ok) {
+                                    throw new Error("Impossibile caricare " + file);
+                                }
+                                return response.text();
+                            })
+                            .then(function(data) {
+                                var parser = new DOMParser();
+                                var xml = parser.parseFromString(data, "text/xml");
+                                var elementi = xml.getElementsByTagNameNS("http://www.tei-c.org/ns/1.0", elemento);
+
+                                for (var i = 0; i < elementi.length; i++) {
+                                    var xmlId = elementi[i].getAttributeNS("http://www.w3.org/XML/1998/namespace", "id");
+
+                                    if (xmlId === id) {
+                                        var nomeElemento = elementi[i].getElementsByTagNameNS(
+                                            "http://www.tei-c.org/ns/1.0",
+                                            elemento === "person"
+                                                ? "persName"
+                                                : elemento === "place"
+                                                    ? "placeName"
+                                                    : elemento === "org"
+                                                        ? "orgName"
+                                                        : "title"
+                                        )[0];
+
+                                        var note = elementi[i].getElementsByTagNameNS("http://www.tei-c.org/ns/1.0", "note");
+                                        var titolo = nomeElemento ? nomeElemento.textContent.trim() : id;
+                                        var testo = "";
+
+                                        for (var j = 0; j < note.length; j++) {
+                                            testo += "<p>" + note[j].textContent.trim() + "</p>";
+                                        }
+
+                                        if (testo === "") {
+                                            testo = "Nessuna informazione disponibile.";
+                                        }
+
+                                        mostraInfo(titolo, testo);
+                                        return;
+                                    }
+                                }
+
+                                mostraInfo(tipo, "Nessuna informazione disponibile.");
+                            })
+                            .catch(function(error) {
+                                mostraInfo("Errore", error.message);
+                            });
+                    }
+
+                    function mostraInfoPersona(id) {
+                        caricaLista("coverlessListPerson.xml", "person", id, "Persona");
+                    }
+
+                    function mostraInfoLuogo(id) {
+                        caricaLista("coverlessListPlace.xml", "place", id, "Luogo");
+                    }
+
+                    function mostraInfoOrg(id) {
+                        caricaLista("coverlessListOrganization.xml", "org", id, "Organizzazione");
+                    }
+
+                    function mostraInfoBibl(id) {
+                        var idNormalizzato = id === "assomoir" ? "assommoir" : id;
+                        caricaLista("coverlessListWork.xml", "bibl", idNormalizzato, "Opera / pubblicazione");
+                    }
+
+                    function chiudiInfo() {
+                        document.getElementById("infoBox").style.display = "none";
+                        document.getElementById("overlay").style.display = "none";
+                    }
+
+                    document.addEventListener("keydown", function(event) {
+                        if (event.key === "Escape") {
+                            chiudiInfo();
+                        }
+                    });
+                </script></body>
+</html>

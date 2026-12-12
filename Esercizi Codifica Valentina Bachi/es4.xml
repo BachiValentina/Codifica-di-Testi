@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Inserire all'interno di un tag un frammento di codice HTML -->
+
+<root>
+    <pagina>
+        <![CDATA[
+            <div>
+                <h1>La mia pagina</h1>
+                <p>Ciao a tutti!</p>
+            </div>
+        ]]>
+    </pagina>
+</root>

@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="it">
+        <fileDesc>
+            <titleStmt>
+                <title>Emilio Zola</title>
+                <respStmt>
+                    <resp>Codifica TEI P5 a cura di</resp>
+                    <name xml:id="VB">Valentina Bachi</name>
+                </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+                <edition>Edizione Digitale 
+                    <date when="2026-12">Dicembre 2026</date>
+                </edition>
+                <respStmt>
+                    <resp>Digital edition project coordinated by</resp>
+                    <name xml:id="DS">Daria Spampinato</name>
+                    <name xml:id="ADS">Antonio Di Silvestro</name>
+                </respStmt>
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name xml:id="LM">Laura Mazzagufo</name>
+                    <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+                    <name xml:id="DB">Denise Bruno</name>
+                </respStmt>
+                <funder>NextGenerationEU</funder>
+                <funder>Ministero dell'Università e della Ricerca</funder>
+                <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+                <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+                <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+            </editionStmt>
+
+            <publicationStmt>
+                <publisher>Università di Pisa</publisher>
+                <pubPlace>Pisa</pubPlace>
+                <availability status="free">
+                    <p>
+                        Opera ad accesso libero per scopi accademici
+                        e di ricerca.
+                    </p>
+                </availability>
+                <date when="2026">2026</date>
+                <idno type="filename">Farfalla_1879_9_6_Emiliozola.xml</idno>
+            </publicationStmt>
+
+            <sourceDesc>
+                <biblStruct xml:id="bibl_farfalla1879_p65">
+                    <analytic>
+                        <author ref="coverlessListPerson.xml#ignoto">Autore ignoto</author>
+                    </analytic>
+                    <monogr>
+                        <title level="j"
+                               xml:id="laFarfalla">
+                            La Farfalla
+                        </title>
+                        <editor role="founder">Angelo Sommaruga</editor>
+                        <imprint>
+                            <pubPlace ref="coverlessListPlace.xml#milano">Milano</pubPlace>
+                            <publisher ref="#org_laFarfalla">
+                                La Farfalla
+                            </publisher>
+                            <date when="1879-09-07">
+                                7 Settembre 1879
+                            </date>
+                        </imprint>
+                        <biblScope unit="volume">9</biblScope>
+                        <biblScope unit="issue">6</biblScope>
+                        <biblScope unit="page">65</biblScope>
+                    </monogr>
+                </biblStruct>
+
+                <msDesc>
+
+                    <msIdentifier>
+
+                        <repository>
+                            Biblioteca Universitaria
+                        </repository>
+
+                        <idno>
+                            Farfalla_1879_0_9_6_65
+                        </idno>
+
+                    </msIdentifier>
+
+
+                    <physDesc>
+
+                        <objectDesc form="periodical">
+
+                            <supportDesc material="paper">
+
+                                <support>
+
+                                    <p>
+                                        Pagina di periodico
+                                        dell'Ottocento, stampata
+                                        su carta e organizzata
+                                        graficamente su due colonne
+                                        verticali.
+                                    </p>
+
+                                </support>
+
+                            </supportDesc>
+
+                            <layoutDesc>
+
+                                <layout columns="2">
+
+                                    <p>
+                                        La pagina è organizzata su
+                                        due colonne verticali.
+                                        La prima contiene il primo
+                                        testo, mentre la seconda
+                                        contiene la sua conclusione
+                                        e un ulteriore testo intitolato
+                                        EMILIO ZOLA.
+                                    </p>
+
+                                </layout>
+
+                            </layoutDesc>
+
+                        </objectDesc>
+
+                    </physDesc>
+
+                    <history>
+
+                        <origin>
+
+                            <p>
+                                La Farfalla fu fondata a Cagliari
+                                il 27 febbraio 1876 da Angelo Sommaruga
+                                e trasferita a Milano dal 30 settembre
+                                1877, dove assunse cadenza settimanale.
+                            </p>
+
+                        </origin>
+
+                    </history>
+
+                </msDesc>
+
+            </sourceDesc>
+
+        </fileDesc>
+
+        <encodingDesc>
+            <projectDesc>
+                <p>
+                    Documento codificato per il progetto universitario
+                    di "Codifica di testi" presso l'Università di Pisa.
+                </p>
+            </projectDesc>
+
+            <editorialDecl>
+                <!-- SILLABAZIONE   -->
+                <hyphenation eol="hard" rend="all">
+                    <p>
+                        I trattini di sillabazione presenti alla fine
+                        delle righe sono stati conservati. Le parole
+                        spezzate tra due righe sono indicate mediante
+                        l'attributo <att>break</att> dell'elemento <gi>lb</gi>.
+                    </p>
+
+                </hyphenation>
+
+                <!-- NORMALIZZAZIONE -->
+
+                <normalization>
+
+                    <p>
+                        La trascrizione conserva le forme grafiche,
+                        ortografiche e linguistiche dell'originale
+                        senza normalizzazione.
+                    </p>
+
+                </normalization>
+
+                <!-- PUNTEGGIATURA  -->
+
+                <punctuation marks="all">
+
+                    <p>
+                        La punteggiatura dell'originale è stata
+                        integralmente conservata.
+                    </p>
+
+                </punctuation>
+
+            </editorialDecl>
+
+        </encodingDesc>
+
+        <!-- PROFILO DEL DOCUMENTO  -->
+
+        <profileDesc>
+            <langUsage>
+                <language ident="it">
+                    Italiano
+                </language>
+                <language ident="fr">
+                    Francese
+                </language>
+            </langUsage>
+
+            
+        </profileDesc>
+    </teiHeader>
+
+<facsimile>
+    <surface xml:id="page_65">
+        <graphic url="Farfalla_1879_0_9_6_65.tif" width="3342.666666px" height="5118.666666px" />
+
+        <!-- Intestazione / Numero di pagina -->
+        <zone xml:id="zone_header" ulx="1515" uly="223" lrx="1781" lry="229" />
+
+        <!-- ===== COLONNA DI SINISTRA ===== -->
+
+        <!-- Poligono 1 (21 righe) -->
+        <zone xml:id="zone_col1_block1" points="342,332 1610,329 329,1760 1595,1760">
+            <zone xml:id="line_1" ulx="399" uly="386" lrx="1611" lry="395" />
+            <zone xml:id="line_2" ulx="349" uly="452" lrx="1611" lry="462" />
+            <zone xml:id="line_3" ulx="346" uly="518" lrx="721" lry="526" />
+            <zone xml:id="line_4" ulx="397" uly="594" lrx="1605" lry="598" />
+            <zone xml:id="line_5" ulx="349" uly="654" lrx="1611" lry="664" />
+            <zone xml:id="line_6" ulx="347" uly="722" lrx="1508" lry="729" />
+            <zone xml:id="line_7" ulx="392" uly="789" lrx="1091" lry="795" />
+            <zone xml:id="line_8" ulx="399" uly="851" lrx="999" lry="858" />
+            <zone xml:id="line_9" ulx="395" uly="918" lrx="1603" lry="929" />
+            <zone xml:id="line_10" ulx="339" uly="981" lrx="1331" lry="998" />
+            <zone xml:id="line_11" ulx="393" uly="1052" lrx="1609" lry="1063" />
+            <zone xml:id="line_12" ulx="344" uly="1115" lrx="1211" lry="1125" />
+            <zone xml:id="line_13" ulx="391" uly="1184" lrx="1609" lry="1198" />
+            <zone xml:id="line_14" ulx="343" uly="1253" lrx="1607" lry="1265" />
+            <zone xml:id="line_15" ulx="343" uly="1320" lrx="1605" lry="1331" />
+            <zone xml:id="line_16" ulx="343" uly="1384" lrx="1602" lry="1400" />
+            <zone xml:id="line_17" ulx="342" uly="1447" lrx="1605" lry="1463" />
+            <zone xml:id="line_18" ulx="341" uly="1512" lrx="909" lry="1523" />
+            <zone xml:id="line_19" ulx="391" uly="1580" lrx="1603" lry="1594" />
+            <zone xml:id="line_20" ulx="341" uly="1647" lrx="1605" lry="1663" />
+            <zone xml:id="line_21" ulx="341" uly="1716" lrx="552" lry="1718" />
+        </zone>
+
+        <!-- Poligono 2 (2 righe) -->
+        <zone xml:id="zone_col1_block2" points="674,1822 1183,1822 676,1926 1183,1935">
+            <zone xml:id="line_22" ulx="694" uly="1852" lrx="1149" lry="1858" />
+            <zone xml:id="line_23" ulx="754" uly="1904" lrx="1174" lry="1910" />
+        </zone>
+
+        <!-- Poligono 3 (21 righe) -->
+        <zone xml:id="zone_col1_block3" points="330,1983 1604,1983 1593,3395">
+            <zone xml:id="line_24" ulx="384" uly="2029" lrx="1601" lry="2044" />
+            <zone xml:id="line_25" ulx="333" uly="2094" lrx="889" lry="2103" />
+            <zone xml:id="line_26" ulx="388" uly="2164" lrx="1599" lry="2178" />
+            <zone xml:id="line_27" ulx="333" uly="2227" lrx="1508" lry="2240" />
+            <zone xml:id="line_28" ulx="387" uly="2297" lrx="1546" lry="2310" />
+            <zone xml:id="line_29" ulx="386" uly="2364" lrx="1600" lry="2379" />
+            <zone xml:id="line_30" ulx="333" uly="2431" lrx="1599" lry="2444" />
+            <zone xml:id="line_31" ulx="381" uly="2563" lrx="1603" lry="2576" />
+            <zone xml:id="line_32" ulx="334" uly="2633" lrx="1599" lry="2642" />
+            <zone xml:id="line_33" ulx="337" uly="2694" lrx="1591" lry="2705" />
+            <zone xml:id="line_34" ulx="383" uly="2760" lrx="1203" lry="2769" />
+            <zone xml:id="line_35" ulx="380" uly="2830" lrx="1059" lry="2836" />
+            <zone xml:id="line_36" ulx="381" uly="2893" lrx="1591" lry="2906" />
+            <zone xml:id="line_37" ulx="385" uly="3036" lrx="808" lry="3037" />
+            <zone xml:id="line_38" ulx="372" uly="3097" lrx="1587" lry="3103" />
+            <zone xml:id="line_39" ulx="323" uly="3158" lrx="1450" lry="3170" />
+            <zone xml:id="line_40" ulx="371" uly="3225" lrx="958" lry="3231" />
+            <zone xml:id="line_41" ulx="377" uly="3291" lrx="1591" lry="3306" />
+            <zone xml:id="line_42" ulx="329" uly="3359" lrx="867" lry="3360" />
+            <zone xml:id="line_43" ulx="315" uly="3432" lrx="1586" lry="3446" />
+            <zone xml:id="line_44" ulx="317" uly="3500" lrx="1587" lry="3514" />
+        </zone>
+
+        <!-- 2 Righe Puntini (Esterne ai poligoni) -->
+        <zone xml:id="line_dots1" ulx="334" uly="2497" lrx="551" lry="2497" />
+        <zone xml:id="line_dots2" ulx="325" uly="2963" lrx="500" lry="2965" />
+
+        <!-- Poligono 4 (5 righe) -->
+        <zone xml:id="zone_col1_block4" points="321,3536 1595,3532 307,3855 1591,3844">
+            <zone xml:id="line_45" ulx="379" uly="3556" lrx="1591" lry="3570" />
+            <zone xml:id="line_46" ulx="327" uly="3625" lrx="1591" lry="3637" />
+            <zone xml:id="line_47" ulx="321" uly="3692" lrx="1588" lry="3703" />
+            <zone xml:id="line_48" ulx="320" uly="3760" lrx="1587" lry="3773" />
+            <zone xml:id="line_49" ulx="319" uly="3823" lrx="705" lry="3827" />
+        </zone>
+
+        <!-- Poligono 5 (4 righe) -->
+        <zone xml:id="zone_col1_block5" points="673,3951 1236,3944 675,4179 1241,4172">
+            <zone xml:id="line_50" ulx="684" uly="3977" lrx="1225" lry="3986" />
+            <zone xml:id="line_51" ulx="735" uly="4039" lrx="1138" lry="4046" />
+            <zone xml:id="line_52" ulx="733" uly="4100" lrx="1192" lry="4107" />
+            <zone xml:id="line_53" ulx="731" uly="4163" lrx="1095" lry="4166" />
+        </zone>
+
+        <!-- Poligono 6 (4 righe) -->
+        <zone xml:id="zone_col1_block6" points="299,4227 1591,4227 298,4555 1582,4555">
+            <zone xml:id="line_54" ulx="379" uly="4300" lrx="1586" lry="4307" />
+            <zone xml:id="line_55" ulx="319" uly="4363" lrx="1582" lry="4376" />
+            <zone xml:id="line_56" ulx="319" uly="4432" lrx="1579" lry="4440" />
+            <zone xml:id="line_57" ulx="316" uly="4497" lrx="1579" lry="4508" />
+        </zone>
+
+        <!-- ===== COLONNA DI DESTRA ===== -->
+
+        <!-- Poligono 7 (3 righe) -->
+        <zone xml:id="zone_col2_block1" points="1668,342 2953,354 1679,604 2941,606">
+            <zone xml:id="line_58" ulx="1677" uly="397" lrx="2940" lry="405" />
+            <zone xml:id="line_59" ulx="1676" uly="469" lrx="2557" lry="475" />
+            <zone xml:id="line_60" ulx="2493" uly="565" lrx="2853" lry="568" />
+        </zone>
+
+        <!-- Poligono 8 (3 righe) -->
+        <zone xml:id="zone_col2_block2" points="1672,726 2956,729 1659,957 2951,961">
+            <zone xml:id="line_61" ulx="1725" uly="782" lrx="2934" lry="795" />
+            <zone xml:id="line_62" ulx="1675" uly="846" lrx="2934" lry="859" />
+            <zone xml:id="line_63" ulx="1672" uly="920" lrx="2575" lry="924" />
+        </zone>
+
+        <!-- Poligono 9 (49 elementi: titolo, illustrazione e righe) -->
+        <zone xml:id="zone_col2_block3" points="1672,1076 2948,1090 1633,4552 2936,4554">
+            <zone xml:id="line_64" ulx="1800" uly="1178" lrx="2806" lry="1182" />
+            <zone xml:id="zone_illustration" ulx="2172" uly="1310" lrx="2417" lry="1313" />
+            <zone xml:id="line_65" ulx="1734" uly="1444" lrx="2843" lry="1456" />
+            <zone xml:id="line_66" ulx="1942" uly="1516" lrx="2935" lry="1526" />
+            <zone xml:id="line_67" ulx="1864" uly="1581" lrx="2931" lry="1593" />
+            <zone xml:id="line_68" ulx="1867" uly="1651" lrx="2934" lry="1661" />
+            <zone xml:id="line_69" ulx="1668" uly="1711" lrx="2100" lry="1720" />
+            <zone xml:id="line_70" ulx="1719" uly="1782" lrx="2616" lry="1798" />
+            <zone xml:id="line_71" ulx="1722" uly="1849" lrx="2750" lry="1862" />
+            <zone xml:id="line_72" ulx="1721" uly="1916" lrx="2926" lry="1934" />
+            <zone xml:id="line_73" ulx="1664" uly="1980" lrx="2313" lry="1996" />
+            <zone xml:id="line_74" ulx="1719" uly="2045" lrx="2923" lry="2064" />
+            <zone xml:id="line_75" ulx="1667" uly="2114" lrx="1836" lry="2116" />
+            <zone xml:id="line_76" ulx="1719" uly="2180" lrx="2501" lry="2190" />
+            <zone xml:id="line_77" ulx="1718" uly="2247" lrx="2925" lry="2267" />
+            <zone xml:id="line_78" ulx="1665" uly="2316" lrx="2926" lry="2336" />
+            <zone xml:id="line_79" ulx="1663" uly="2383" lrx="2924" lry="2400" />
+            <zone xml:id="line_80" ulx="1664" uly="2448" lrx="2926" lry="2464" />
+            <zone xml:id="line_81" ulx="1720" uly="2515" lrx="2926" lry="2523" />
+            <zone xml:id="line_82" ulx="1665" uly="2579" lrx="2925" lry="2595" />
+            <zone xml:id="line_83" ulx="1665" uly="2645" lrx="1865" lry="2650" />
+            <zone xml:id="line_84" ulx="1717" uly="2714" lrx="2922" lry="2731" />
+            <zone xml:id="line_85" ulx="1663" uly="2775" lrx="2347" lry="2790" />
+            <zone xml:id="line_86" ulx="1713" uly="2845" lrx="2919" lry="2865" />
+            <zone xml:id="line_87" ulx="1663" uly="2916" lrx="2913" lry="2932" />
+            <zone xml:id="line_88" ulx="1663" uly="2983" lrx="2923" lry="2990" />
+            <zone xml:id="line_89" ulx="1655" uly="3050" lrx="2922" lry="3061" />
+            <zone xml:id="line_90" ulx="1657" uly="3112" lrx="2165" lry="3121" />
+            <zone xml:id="line_91" ulx="1711" uly="3180" lrx="2920" lry="3194" />
+            <zone xml:id="line_92" ulx="1658" uly="3245" lrx="2920" lry="3257" />
+            <zone xml:id="line_93" ulx="1659" uly="3311" lrx="2922" lry="3325" />
+            <zone xml:id="line_94" ulx="1661" uly="3381" lrx="2926" lry="3393" />
+            <zone xml:id="line_95" ulx="1655" uly="3442" lrx="2926" lry="3455" />
+            <zone xml:id="line_96" ulx="1662" uly="3511" lrx="2927" lry="3522" />
+            <zone xml:id="line_97" ulx="1654" uly="3573" lrx="2923" lry="3589" />
+            <zone xml:id="line_98" ulx="1656" uly="3646" lrx="2923" lry="3656" />
+            <zone xml:id="line_99" ulx="1657" uly="3711" lrx="2753" lry="3724" />
+            <zone xml:id="line_100" ulx="1733" uly="3775" lrx="2918" lry="3790" />
+            <zone xml:id="line_101" ulx="1650" uly="3841" lrx="2919" lry="3850" />
+            <zone xml:id="line_102" ulx="1653" uly="3907" lrx="2915" lry="3918" />
+            <zone xml:id="line_103" ulx="1647" uly="3978" lrx="2914" lry="3990" />
+            <zone xml:id="line_104" ulx="1648" uly="4048" lrx="2913" lry="4055" />
+            <zone xml:id="line_105" ulx="1647" uly="4112" lrx="2912" lry="4122" />
+            <zone xml:id="line_106" ulx="1648" uly="4175" lrx="2114" lry="4182" />
+            <zone xml:id="line_107" ulx="1701" uly="4241" lrx="2919" lry="4259" />
+            <zone xml:id="line_108" ulx="1650" uly="4308" lrx="2910" lry="4320" />
+            <zone xml:id="line_109" ulx="1649" uly="4377" lrx="2012" lry="4381" />
+            <zone xml:id="line_110" ulx="1700" uly="4437" lrx="2914" lry="4457" />
+            <zone xml:id="line_111" ulx="1646" uly="4507" lrx="2907" lry="4520" />
+        </zone>
+    </surface>
+</facsimile>
+
+<text>
+    <body>
+        <pb n="65" xml:id="Farfalla_1879_0_9_6_65" facs="#page_65" />
+        <!-- INTESTAZIONE / NUMERO DI PAGINA -->
+        <fw type="page-number" facs="#zone_header">65</fw>
+        <cb n="1" xml:id="col_1-p.65" />
+        <div type="text">
+            <!-- Poligono 1 (21 righe) -->
+            <div type="section" n="1" facs="#zone_col1_block1">
+                <p xml:id="p_1" rend="first-line-indented">
+                    <lb n="1" facs="#line_1" />- <q>Ma in fin dei fini, chi è questa vostra divi-
+                    <lb n="2" facs="#line_2" break="no" />nità? non vi siete per anco presa la briga di far-
+                    <lb n="3" facs="#line_3" break="no" />cela conoscere.</q>
+                    
+                </p>
+                <p xml:id="p_2" rend="first-line-indented">
+                    <lb n="4" facs="#line_4" />- <q>Chi è? E me lo chiedete? è una fanciulla
+                    <lb n="5" facs="#line_5" />stupenda, un visino incantevole, che vorrei posse-
+                    <lb n="6" facs="#line_6" break="no" />dere, per tenermelo sempre dinanzi agli occhi.</q>
+                </p>
+                <p xml:id="p_3" rend="first-line-indented">
+                    <lb n="7" facs="#line_7" />- <q>Ah... dinanzi agli occhi!</q>
+                </p>
+                <p xml:id="p_4" rend="first-line-indented">
+                    <lb n="8" facs="#line_8" />- <q>Sì, proprio dinanzi...</q>
+                </p>
+                <p xml:id="p_5" rend="first-line-indented">
+                    <lb n="9" facs="#line_9" />- <q>Via, via, meno sentimentalismo un'altra volta;
+                    <lb n="10" facs="#line_10" />per ora accontentatevi di presentarcela.</q>
+                </p>
+                <p xml:id="p_6" rend="first-line-indented">
+                    <lb n="11" facs="#line_11" />- <q>Presentarvela? Ma se l'avrete vista le diecine
+                    <lb n="12" facs="#line_12" />di volte, passeggiando in <placeName ref="coverlessListPlace.xml#galleria">Galleria</placeName>!</q>
+                </p>
+                <p xml:id="p_7" rend="first-line-indented">
+                    <lb n="13" facs="#line_13" />- <q>Capirete che delle donne in <placeName ref="coverlessListPlace.xml#galleria">Galleria</placeName> ne pas-
+                    <lb n="14" facs="#line_14" break="no" />san moltissime, e che appunto perché son troppe
+                    <lb n="15" facs="#line_15" />non si posson guardar tutte; e poi generalmente
+                    <lb n="16" facs="#line_16" />queste bellezze portentose camminano sempre in
+                    <lb n="17" facs="#line_17" />fretta per far spiccare maggiormente la voluttuosa
+                    <lb n="18" facs="#line_18" />elasticità delle forme...</q>
+                </p>
+                <p xml:id="p_8" rend="first-line-indented">
+                    <lb n="19" facs="#line_19" />- <q>Ma che elasticità, che forme! quella di cui
+                    <lb n="20" facs="#line_20" />io parlo non si muove mai; è sempre là, coi suoi
+                    <lb n="21" facs="#line_21" />occhioni</q>
+                </p>
+            </div>
+
+            <!-- Poligono 2 (2 righe) -->
+            <div type="section" n="2" facs="#zone_col1_block2">
+                <p xml:id="p_9">
+                    <lb n="22" facs="#line_22" />...... più fulgidi
+                    <lb n="23" facs="#line_23" />Dell'aurea cornice!
+                </p>
+            </div>
+
+            <!-- Poligono 3 (21 righe + puntini) -->
+            <div type="section" n="3" facs="#zone_col1_block3">
+                <p xml:id="p_10" rend="first-line-indented">
+                    <lb n="24" facs="#line_24" />- <q>Dell'aurea cornice? Ma spiegatemi un po': di
+                    <lb n="25" facs="#line_25" />chi intendete parlare?</q>
+                </p>    
+                <p xml:id="p_11" rend="first-line-indented">
+                    <lb n="26" facs="#line_26" />- <q>Oh bella, ma del quadro di <persName type="real" ref="coverlessListPerson.xml#robertoFontana">Roberto Fontana</persName>
+                    <lb n="27" facs="#line_27" />che è messo in mostra nella vetrina dei <name type="family" ref="coverlessListPerson.xml#rizzi">Rizzi</name>.</q>
+                </p>
+                <p xml:id="p_12" rend="first-line-indented">
+                    <lb n="28" facs="#line_28" />- <q>Aaaaah! ... E ci voleva tanto a dirlo prima?</q>
+                </p>
+                <p xml:id="p_13" rend="first-line-indented">
+                    <lb n="29" facs="#line_29" />-<q> Ma credevo d'averlo detto; del resto, non
+                    <lb n="30" facs="#line_30" />convenite anche voi che i miei entusiasmi sono giu-
+                    <lb n="31" facs="#line_31" break="no" />stificati?</q>
+                </p>
+                <p xml:id="p_14" rend="first-line-indented">
+                    <lb n="32" facs="#line_32" />- <q>Veramente, non l'ho guardata che alla sfug-
+                    <lb n="33" facs="#line_33" break="no" />gita; ma adesso che me ne avete parlato con tanto
+                    <lb n="34" facs="#line_34" />calore tornerò a vederla e vi darò il mio giudizio.</q>
+                </p>
+                <p xml:id="p_15" rend="first-line-indented">
+                    <lb n="35" facs="#line_35" />-<q> Lo sentirò proprio volentieri.</q>
+                </p>
+                <p xml:id="p_16" rend="first-line-indented">
+                    <lb n="36" facs="#line_36" />-<q> E se fosse sfavorevole?</q>
+                </p>
+                <p xml:id="p_17" rend="first-line-indented">
+                    <lb n="37" facs="#line_37" />-<q> Allora... allora vi dirò che parlate per di-
+                    <lb n="38" facs="#line_38" break="no" />spetto.</q>
+                </p>
+                <p xml:id="p_18" rend="first-line-indented">
+                    <lb n="39" facs="#line_39" />- <q>Per dispetto?</q>
+                </p>
+                <p xml:id="p_19" rend="first-line-indented">
+                    <lb n="40" facs="#line_40" />- <q>Certamente; perché non potete possederla,
+                    <lb n="41" facs="#line_41" />farla vostra, contemplarla a vostro talento...</q>
+                </p>
+                <p xml:id="p_20" rend="first-line-indented">
+                    <lb n="42" facs="#line_42" />-<q> In carne o in tela?</q>
+                </p>
+                <p xml:id="p_21" rend="first-line-indented">
+                    <lb n="43" facs="#line_43" />- <q>In carne no, non è possibile; m'intendo in
+                    <lb n="44" facs="#line_44" />tela io, avete capito?</q>
+                </p>
+            </div>
+
+            <!-- Separatore grafico -->
+            <metamark function="sectionDivider" facs="#line_dots1">.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .</metamark>
+            <!-- Separatore grafico -->
+            <metamark function="sectionDivider" facs="#line_dots2">.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .</metamark>
+
+            <!-- Poligono 4 (5 righe) -->
+            <div type="section" n="4" facs="#zone_col1_block4">
+                <p xml:id="p_22" rend="first-line-indented">
+                    <lb n="45" facs="#line_45" />Siccome compresi che il mio interlocutore era
+                    <lb n="46" facs="#line_46" />offeso dall'ultima risposta, gli sussurrai in un orec-
+                    <lb n="47" facs="#line_47" break="no" />chia certe paroline che lo fecero sorridere d'un sor-
+                    <lb n="48" facs="#line_48" break="no" />riso significantissimo; e s'allontanò cantarellando
+                    <lb n="49" facs="#line_49" />maliziosamente
+                </p>
+            </div>
+
+            <!-- Poligono 5 (4 righe) -->
+            <div type="section" n="5" facs="#zone_col1_block5">
+                <p xml:id="p_23"> 
+                    <lb n="50" facs="#line_50" />Quegli occhi più fulgidi
+                    <lb n="51" facs="#line_51" />Dell'aurea cornice
+                    <lb n="52" facs="#line_52" />Oh, dimmi se resero
+                    <lb n="53" facs="#line_53" />Un uomo felice!
+                </p>
+            </div>
+
+            <!-- Poligono 6 (4 righe) -->
+            <div type="section" n="6" facs="#zone_col1_block6">
+                <p xml:id="p_24" rend="first-line-indented">
+                    <lb n="54" facs="#line_54" />Vorrei poterle dire anche a voi, lettrici amabi-
+                    <lb n="55" facs="#line_55" break="no" />lissime, quelle misteriose paroline; ma per ora non
+                    <lb n="56" facs="#line_56" />è possibile; acqua in bocca e zitti. Forse verrà un
+                    <lb n="57" facs="#line_57" />giorno... ma allora le cose saranno mutate e io spero
+                </p>
+            </div>
+
+            <cb n="2" xml:id="col_2-p.65" />
+
+            <!-- Poligono 7 (3 righe) -->
+            <div type="section" n="7" facs="#zone_col2_block1">
+                <p xml:id="p_25">
+                    <lb n="58" facs="#line_58" />di non esser più a questo mondo per dovervi man-
+                    <lb n="59" facs="#line_59" break="no" />tenere questa mia mezza promessa.
+                </p>
+                <byline>
+                    <lb n="60" facs="#line_60" />
+                    <persName type="real" ref="coverlessListPerson.xml#donRisorius"><hi rend="italic">Don Risorius</hi></persName>.
+                </byline>
+            </div> 
+        </div>
+
+        <div type="text" xml:id="div_2">
+            <!-- Poligono 8 (3 righe) -->
+            <div type="section" n="8" facs="#zone_col2_block2">
+                <p xml:id="p_26" rend="first-line-indented">
+                    <lb n="61" facs="#line_61" />Abbiamo ricevuto il Numero di saggio dell'<title ref="coverlessListWork.xml#auroraBoreale"><hi rend="italic">Aurora</hi>
+                    <lb n="62" facs="#line_62" /><hi rend="italic">Boreale</hi></title>,e le mandiamo un fraterno saluto insieme
+                    <lb n="63" facs="#line_63" />all'augurio di prospera e lunga vita.
+                </p>
+            </div>
+        </div>
+
+        <div type="text" xml:id="div_3">
+            <!-- Poligono 9 -->
+            
+            <div type="section" n="9" facs="#zone_col2_block3">
+            
+                <head type="main" facs="#line_64">
+                    <lb facs="#line_64" n="64" /><persName type="real" ref="coverlessListPerson.xml#emilioZola">EMILIO ZOLA</persName>
+                </head>
+            
+                <figure facs="#zone_illustration" type="ornament" />
+                <p xml:id="p_27">
+                    <lb n="65" facs="#line_65" /><hi rend="dropcap-large" n="2">S</hi>iamo nella <placeName type="real" ref="coverlessListPlace.xml#placePantheon"><hi rend="italic">Place du Pantheon</hi></placeName> a <placeName type="real" ref="coverlessListPlace.xml#parigi">Parigi</placeName>.
+                    <lb n="66" facs="#line_66" />Fa un freddo intenso. Un giovinetto pal-
+                    <lb n="67" facs="#line_67" break="no" />lido, dai lunghi capelli neri, s'avvicina ad
+                    <lb n="68" facs="#line_68" />una <foreign xml:lang="fr"><hi rend="italic">grisette</hi></foreign> del quartiere latino, che lo at-
+                    <lb n="69" facs="#line_69" break="no" />tende da un'ora.
+                </p>
+                <p xml:id="p_28" rend="first-line-indented">
+                    <lb n="70" facs="#line_70" />- <q>E così?</q> — domanda alla ragazza.
+                </p>
+                <p xml:id="p_29" rend="first-line-indented">
+                    <lb n="71" facs="#line_71" />- <q>Nulla! Non ho trovato nessun amico.</q>
+                </p>
+                <p xml:id="p_30" rend="first-line-indented">
+                    <lb n="72" facs="#line_72" />-<q>Ma io non ho fatto colazione e sono le cin-
+                    <lb n="73" facs="#line_73" break="no"/>que</q>, mormora la <foreign xml:lang="fr"><hi rend="italic">grisette</hi></foreign>.
+                </p>
+                <p xml:id="p_31" rend="first-line-indented">
+                    <lb n="74" facs="#line_74" />- <q>Ed io neppure</q>, risponde il giovane dai neri
+                    <lb n="75" facs="#line_75" />capelli.
+                </p>
+                <p xml:id="p_32" rend="first-line-indented">
+                    <lb n="76" facs="#line_76" />- <q>Allora non si mangia oggi?</q>
+                </p>
+                <p xml:id="p_33" rend="first-line-indented">
+                    <lb n="77" facs="#line_77" />Egli resta un momento pensoso; poscia obbedendo
+                    <lb n="78" facs="#line_78" />ad una subitanea risoluzione, là in mezzo alla piazza
+                    <lb n="79" facs="#line_79" />del <placeName type="real" ref="coverlessListPlace.xml#placePantheon">Pantheon</placeName>, con un freddo di dieci gradi, si leva
+                    <lb n="80" facs="#line_80" />la giubba e la porge alla sua compagna, dicendole:
+                </p>
+                <p xml:id="p_34" rend="first-line-indented">
+                    <lb n="81" facs="#line_81" />- <q>Portala al monte, e compera da pranzo.</q> — E
+                    <lb n="82" facs="#line_82" />così dicendo ritorna alla sua camera in maniche di
+                    <lb n="83" facs="#line_83" />camicia.
+                </p>
+                <p xml:id="p_35" rend="first-line-indented">
+                    <lb n="84" facs="#line_84" />Il tempo non conservò il ricordo della <foreign xml:lang="fr"><hi rend="italic">grisette</hi></foreign>.
+                    <lb n="85" facs="#line_85" />Il giovane era <persName type="real" ref="coverlessListPerson.xml#emilioZola">Emilio Zola</persName>.
+                </p>
+                <p xml:id="p_36" rend="first-line-indented">
+                    <lb n="86" facs="#line_86" />A quell'epoca il futuro autore dei <title ref="coverlessListWork.xml#rougonMacquart"><hi rend="italic">Rougon Mac-</hi>
+                    <lb n="87" facs="#line_87" break="no" /><hi rend="italic">quart</hi></title> era poeta come tutti i giovani della sua età;
+                    <lb n="88" facs="#line_88" />dal mattino alla sera faceva versi, e <persName type="real" ref="coverlessListPerson.xml#victorHugo">Hugo</persName> era il
+                    <lb n="89" facs="#line_89" />suo ideale. Aveva il cervello pieno di entusiasmo ed
+                    <lb n="90" facs="#line_90" />il cuore di speranze.
+                </p>
+                <p xml:id="p_37" rend="first-line-indented">
+                    <lb n="91" facs="#line_91" />A vent'anni non si dubita, si spera tutto. La
+                    <lb n="92" facs="#line_92" />miseria istessa non ha potere sulla giovinezza. Al-
+                    <lb n="93" facs="#line_93" break="no" />cuni amici di famiglia s'occupavano di <persName type="real" ref="coverlessListPerson.xml#emilioZola">Zola</persName> e gli
+                    <lb n="94" facs="#line_94" />avevano promesso d'impiegarlo. Suo padre, d'origine
+                    <lb n="95" facs="#line_95" />italiana, era nato a <placeName type="real" ref="coverlessListPlace.xml#TS">Trieste</placeName>, dove aveva lasciato
+                    <lb n="96" facs="#line_96" />anche come ingegnere eccellenti ricordi. La morte
+                    <lb n="97" facs="#line_97" />lo sorprese in mezzo ai suoi lavori. La liquidazione
+                    <lb n="98" facs="#line_98" />dell'asse paterno e numerosi processi sostenuti dalla
+                    <lb n="99" facs="#line_99" />vedova assorbirono a poco a poco l'eredità.
+                </p>
+                <p xml:id="p_38" rend="first-line-indented">
+                    <lb n="100" facs="#line_100" /><persName type="real" ref="coverlessListPerson.xml#emilioZola">Emilio</persName> era venuto a <placeName type="real" ref="coverlessListPlace.xml#parigi">Parigi</placeName>, colla madre, per un
+                    <lb n="101" facs="#line_101" />ultimo processo, ultima speranza! Lo perdettero!
+                    <lb n="102" facs="#line_102" /><persName type="real" ref="coverlessListPerson.xml#emilioZola">Emilio Zola</persName>, obbligato a troncare i suoi studj, si
+                    <lb n="103" facs="#line_103" />trovò senza risorse sul lastrico. Un amico di suo
+                    <lb n="104" facs="#line_104" />padre poté finalmente impiegarlo in un deposito
+                    <lb n="105" facs="#line_105" />nella <placeName type="real" ref="coverlessListPlace.xml#rueDeLaFouvre"><hi rend="italic">Rue de la Fouvre</hi></placeName>, con uno stipendio di ot-
+                    <lb n="106" facs="#line_106" break="no" />tanta lire al mese.
+                </p>
+                <p xml:id="p_39" rend="first-line-indented">
+                    <lb n="107" facs="#line_107" />Il pane quotidiano era assicurato, e ciò gli per-
+                    <lb n="108" facs="#line_108" break="no" />metteva d'aspettare un impiego promessogli nella
+                    <lb n="109" facs="#line_109" /><orgName type="publisher" ref="coverlessListOrganization.xml#hachette">casa Hachette</orgName>.
+                </p>
+                <p xml:id="p_40" rend="first-line-indented">
+                    <lb n="110" facs="#line_110" />Le occupazioni di <persName type="real" ref="coverlessListPerson.xml#emilioZola">Zola</persName> nella casa <orgName type="publisher" ref="coverlessListOrganization.xml#hachette">Hachette</orgName> erano
+                    <lb n="111" facs="#line_111" />più che modeste, era impiegato al magazzino. Oltre
+                </p>
+            </div>
+        </div>
+    </body>
+</text>
+</TEI>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader xml:lang="it">
+        <fileDesc>
+          <titleStmt>
+            <title type="main">Bibliografia</title>
+            <title type="subtitle">Emilio Zola. - L'assommoir.</title>
+          <respStmt>
+            <resp>Conversione TEI P5 a cura di</resp>
+            <name xml:id="VB">Valentina Bachi</name>
+          </respStmt>
+        </titleStmt>
+
+        <editionStmt>
+          <edition>Edizione Digitale 
+            <date when="2026-12">Dicembre 2026</date>
+          </edition>
+        </editionStmt>
+
+        <publicationStmt>
+          <publisher>Università di Pisa</publisher>
+          <pubPlace>Pisa</pubPlace>
+          <availability status="free">
+            <p>Opera ad accesso libero per scopi accademici e di ricerca.</p>
+          </availability>
+          <date when="2026">2026</date>
+          <idno type="filename">Farfalla_1877_3_5_Bibliografia.xml</idno>
+        </publicationStmt>
+
+        <sourceDesc>
+        <!-- Scheda bibliografica arricchita della rivista -->
+          <biblStruct>
+            <analytic>
+              <title level="a">Bibliografia, Emilio Zola. - L'assommoir.</title>
+              <author ref="coverlessListPerson.xml#ignoto">Autore ignoto</author>
+            </analytic>
+            <monogr>
+              <title level="j" xml:id="laFarfalla">La Farfalla</title>
+              <editor role="founder">Angelo Sommaruga</editor>
+              <imprint>
+                <pubPlace>Milano</pubPlace>
+                <publisher ref="#org_laFarfalla">La Farfalla</publisher>
+                <date when="1877">1877</date>
+                <biblScope unit="volume">3</biblScope>
+                <biblScope unit="issue">5</biblScope>
+                <biblScope unit="page" from="40" to="41">40 - 41</biblScope>
+              </imprint>
+            </monogr>
+          </biblStruct>
+        </sourceDesc>
+      </fileDesc>
+
+      <encodingDesc>
+        <projectDesc>
+          <p>Documento codificato per l'esame universitario di "Codifica di testi" presso l'Università di Pisa.</p>
+        </projectDesc>
+        <editorialDecl>
+          <hyphenation>
+            <p>Tutti i trattini di sillabazione a fine riga sono stati conservati e marcati con attributi dedicati.</p>
+          </hyphenation>
+          <normalization>
+            <p>Il testo rispetta fedelmente le forme grafiche e la punteggiatura dell'originale a stampa.</p>
+          </normalization>
+          <punctuation>
+            <p>La punteggiatura originale è stata interamente mantenuta.</p>
+          </punctuation>
+        </editorialDecl>
+      </encodingDesc>
+
+      <profileDesc>
+         <textClass>
+            <keywords>
+               <term type="text">Recensione</term>
+            </keywords>
+            <keywords scheme="#themesTaxonomy">
+               <term type="themes" ref="coverlessTassonomia.xml#emarginazioneEdEsclusione">Emarginazione ed esclusione</term>
+               <term type="themes" ref="coverlessTassonomia.xml#rappresentazione">Rappresentazione</term>
+               <term type="themes" ref="coverlessTassonomia.xml#vero_verita">Vero e verità</term>
+               <term type="themes" ref="coverlessTassonomia.xml#genere_letterario">Genere letterario</term>
+               <term type="themes" ref="coverlessTassonomia.xml#studio_osservazione">Studio e osservazione</term>
+               <term type="themes" ref="coverlessTassonomia.xml#autorialita_narrativita">Forma e autorialità</term>
+               <term type="themes" ref="coverlessTassonomia.xml#narrazione">Narrazione</term>
+               <term type="themes" ref="coverlessTassonomia.xml#ismi">Ismi</term>
+            </keywords>
+         </textClass>
+         <creation>
+            <placeName ref="coverlessListPlace.xml#CA">Cagliari</placeName>
+            <date when="1877">1877</date>
+         </creation>
+         <langUsage>
+            <language ident="it">Italiano</language>
+            <language ident="it-x-800">Italiano di fine Ottocento</language>
+            <language ident="fr">Francese</language>
+         </langUsage>
+      </profileDesc>
+      
+    </teiHeader>
+
+    <facsimile>
+    <!-- Prima pagina (Farfalla_1877_3_5_40_Bibliografia.tif) -->
+        <surface>
+            <graphic url='Farfalla_1877_3_5_40_Bibliografia.tif' width='3412.666666px' height='4994.666666px' />
+            <zone xml:id="line_b1" ulx="2174" uly="3253" lrx="2745" lry="3253" />
+            <zone xml:id="line_b2" ulx="1899" uly="3420" lrx="3077" lry="3429" />
+            <zone xml:id="line_b3" ulx="1822" uly="3477" lrx="2425" lry="3493" />
+            <zone xml:id="line_b4" ulx="1907" uly="3571" lrx="3082" lry="3585" />
+            <zone xml:id="line_b5" ulx="1832" uly="3619" lrx="3080" lry="3633" />
+            <zone xml:id="line_b6" ulx="1828" uly="3667" lrx="3078" lry="3681" />
+            <zone xml:id="line_b7" ulx="1910" uly="3716" lrx="3079" lry="3727" />
+            <zone xml:id="line_b8" ulx="1831" uly="3762" lrx="3080" lry="3778" />
+            <zone xml:id="line_b9" ulx="1832" uly="3815" lrx="2684" lry="3828" />
+            <zone xml:id="line_b10" ulx="1909" uly="3860" lrx="3082" lry="3874" />
+            <zone xml:id="line_b11" ulx="1833" uly="3908" lrx="3082" lry="3918" />
+            <zone xml:id="line_b12" ulx="1830" uly="3958" lrx="2575" lry="3970" />
+            <zone xml:id="line_b13" ulx="1906" uly="4006" lrx="3084" lry="4016" />
+            <zone xml:id="line_b14" ulx="1831" uly="4054" lrx="3076" lry="4066" />
+            <zone xml:id="line_b15" ulx="1833" uly="4101" lrx="3072" lry="4117" />
+            <zone xml:id="line_b16" ulx="1836" uly="4149" lrx="3081" lry="4167" />
+            <zone xml:id="line_b17" ulx="1835" uly="4200" lrx="3084" lry="4210" />
+            <zone xml:id="line_b18" ulx="1838" uly="4245" lrx="3082" lry="4264" />
+            <zone xml:id="line_b19" ulx="1830" uly="4303" lrx="2291" lry="4312" />
+            <zone xml:id="line_b20" ulx="1914" uly="4339" lrx="3084" lry="4356" />
+            <zone xml:id="line_b21" ulx="1837" uly="4390" lrx="3084" lry="4408" />
+            <zone xml:id="line_b22" ulx="1836" uly="4437" lrx="3084" lry="4451" />
+            <zone xml:id="line_b23" ulx="1836" uly="4489" lrx="3079" lry="4503" />
+            <zone xml:id="line_b24" ulx="1837" uly="4539" lrx="2754" lry="4548" />
+        </surface>
+
+        <!-- Seconda pagina (Farfalla_1877_3_5_41_Bibliografia.tif) -->
+        <surface>
+            <graphic url='Farfalla_1877_3_5_41_Bibliografia.tif' width='3384.666666px' height='4967.666666px' />
+            <zone xml:id="line_b25" ulx="471" uly="647" lrx="996" lry="654" />
+            <zone xml:id="line_b26" ulx="468" uly="691" lrx="1647" lry="697" />
+            <zone xml:id="line_b27" ulx="394" uly="739" lrx="1647" lry="755" />
+            <zone xml:id="line_b28" ulx="394" uly="787" lrx="1645" lry="800" />
+            <zone xml:id="line_b29" ulx="397" uly="838" lrx="1646" lry="853" />
+            <zone xml:id="line_b30" ulx="391" uly="884" lrx="1561" lry="900" />
+            <zone xml:id="line_b31" ulx="460" uly="933" lrx="1641" lry="943" />
+            <zone xml:id="line_b32" ulx="389" uly="981" lrx="1647" lry="999" />
+            <zone xml:id="line_b33" ulx="393" uly="1031" lrx="1643" lry="1041" />
+            <zone xml:id="line_b34" ulx="395" uly="1077" lrx="1637" lry="1093" />
+            <zone xml:id="line_b35" ulx="389" uly="1127" lrx="1254" lry="1144" />
+            <zone xml:id="line_b36" ulx="465" uly="1177" lrx="1649" lry="1187" />
+            <zone xml:id="line_b37" ulx="391" uly="1223" lrx="1645" lry="1239" />
+            <zone xml:id="line_b38" ulx="399" uly="1275" lrx="1646" lry="1286" />
+            <zone xml:id="line_b39" ulx="395" uly="1319" lrx="1349" lry="1336" />
+            <zone xml:id="line_b40" ulx="455" uly="1371" lrx="1647" lry="1383" />
+            <zone xml:id="line_b41" ulx="389" uly="1427" lrx="839" lry="1435" />
+            <zone xml:id="line_b42" ulx="467" uly="1465" lrx="1644" lry="1480" />
+            <zone xml:id="line_b43" ulx="393" uly="1516" lrx="1646" lry="1533" />
+            <zone xml:id="line_b44" ulx="390" uly="1562" lrx="1545" lry="1576" />
+            <zone xml:id="line_b45" ulx="463" uly="1620" lrx="880" lry="1623" />
+            <zone xml:id="line_b46" ulx="467" uly="1663" lrx="1644" lry="1674" />
+            <zone xml:id="line_b47" ulx="393" uly="1709" lrx="1647" lry="1721" />
+            <zone xml:id="line_b48" ulx="391" uly="1758" lrx="1640" lry="1774" />
+            <zone xml:id="line_b49" ulx="394" uly="1805" lrx="1645" lry="1821" />
+            <zone xml:id="line_b50" ulx="391" uly="1855" lrx="1640" lry="1870" />
+            <zone xml:id="line_b51" ulx="394" uly="1903" lrx="1253" lry="1920" />
+            <zone xml:id="line_b52" ulx="460" uly="1947" lrx="1642" lry="1961" />
+            <zone xml:id="line_b53" ulx="393" uly="2009" lrx="725" lry="2013" />
+            <zone xml:id="line_b54" ulx="463" uly="2050" lrx="1646" lry="2059" />
+            <zone xml:id="line_b55" ulx="389" uly="2095" lrx="1643" lry="2111" />
+            <zone xml:id="line_b56" ulx="395" uly="2143" lrx="1641" lry="2160" />
+            <zone xml:id="line_b57" ulx="389" uly="2193" lrx="1647" lry="2205" />
+            <zone xml:id="line_b58" ulx="393" uly="2246" lrx="965" lry="2255" />
+            <zone xml:id="line_b59" ulx="459" uly="2292" lrx="1645" lry="2303" />
+            <zone xml:id="line_b60" ulx="378" uly="2345" lrx="1170" lry="2347" />
+            <zone xml:id="line_b61" ulx="458" uly="2384" lrx="1646" lry="2400" />
+            <zone xml:id="line_b62" ulx="386" uly="2435" lrx="1645" lry="2445" />
+            <zone xml:id="line_b63" ulx="389" uly="2483" lrx="1649" lry="2496" />
+            <zone xml:id="line_b64" ulx="457" uly="2529" lrx="1639" lry="2538" />
+            <zone xml:id="line_b65" ulx="387" uly="2577" lrx="1461" lry="2589" />
+            <zone xml:id="line_b66" ulx="456" uly="2632" lrx="1647" lry="2637" />
+            <zone xml:id="line_b67" ulx="388" uly="2677" lrx="1650" lry="2687" />
+            <zone xml:id="line_b68" ulx="384" uly="2735" lrx="883" lry="2738" />
+        </surface>
+    </facsimile>
+
+    <text type="recensione">
+        <body>
+            
+            <div type="bibliography">
+                <lb facs="#line_b1" n="1" /><head rend="large">Bibliografia</head>
+                <p>
+                    <lb facs="#line_b2" n="2" /><persName type="real" ref="coverlessListPerson.xml#emilioZola">Emilio Zola</persName>. — <title ref="coverlessListWork.xml#assommoir" level="m">L'assommoir</title>. 
+                    <placeName type="real" ref="coverlessListPlace.xml#parigi">Paris</placeName>. <orgName ref="coverlessListOrganization.xml#charpentier">Charpentier 
+                    <lb facs="#line_b3" n="3" />&amp; Comp. editori</orgName> <choice><abbr>L.</abbr><expan>Lire</expan></choice> 3,50.
+                </p>
+
+              
+                <p n="1">
+                    <lb facs="#line_b4" n="4" rend="line-indented"/>Avete mai <choice><orig>veduto</orig><reg>visto</reg></choice> un <term type="verbum" subtype="evoluzione_sociale">padrone-spazzacamino</term> infe-
+                    <lb facs="#line_b5" n="5" />rocire contro lo <term type="verbum" subtype="evoluzione_sociale">sgraziato piccino ch'egli ha comprato</term>
+                    <lb facs="#line_b6" n="6" />e cui batte regolarmente ogni mattina ed ogni sera?
+                    <lb facs="#line_b7" n="7" rend="line-indented"/>Avete mai visto il <choice><orig>lenone</orig><reg>sfruttatore</reg></choice> del <choice><orig>lupanare</orig><reg>bordello</reg></choice> il quale
+                    <lb facs="#line_b8" n="8" />schiaffeggia impunemente la <term type="verbum" subtype="evoluzione_sociale">miserabile</term> che non ha
+                    <lb facs="#line_b9" n="9" /><choice><orig>saputa guadagnare</orig><reg>saputo guadagnare</reg></choice> la sua giornata?
+                    <lb facs="#line_b10" n="10" rend="line-indented"/>Avete mai visto il figlio alzar la mano sulla sua
+                    <lb facs="#line_b11" n="11" />vecchia madre, <choice><orig>vituperando</orig><reg>insultando</reg></choice> i di lei bianchi <choice><orig>capegli</orig><reg>capelli</reg></choice>
+                    <lb facs="#line_b12" n="12" />colle più orrende <choice><orig>contumelie</orig><reg>offese</reg></choice>...?
+                    <lb facs="#line_b13" n="13" rend="line-indented"/>Ebbene se avete <choice><orig>veduto</orig><reg>visto</reg></choice> tutto questo; ebbene, allora
+                    <lb facs="#line_b14" n="14" />dei tre orrori diversi da voi provati fate un <choice><orig>orror</orig><reg>orrore</reg></choice>
+                    <lb facs="#line_b15" n="15" />solo: e questo orrore, in <term type="verbum" subtype="vero_verita">verità</term> lo vi dico, non sarà
+                    <lb facs="#line_b16" n="16" />ancora la millesima parte dell'orrore provato da me
+                    <lb facs="#line_b17" n="17" />alla lettura del nuovo <term type="forma_letteraria" subtype="genere_letterario">romanzo</term> <title ref="coverlessListWork.xml#assomoir"><foreign xml:lang="fr" rend="italic">L'assommoir</foreign></title>, testé
+                    <lb facs="#line_b18" n="18" />pubblicato da <persName type="real" ref="coverlessListPerson.xml#emileZola" xml:lang="it">Emilio Zola</persName>, il valentissimo <term type="forma_letteraria" subtype="ismi">caposcuola</term>
+                    <lb facs="#line_b19" n="19" />del genere <term type="forma_letteraria" subtype="ismi">genere realista</term>.
+                    <lb facs="#line_b20" n="20" rend="line-indented"/>Dieci volte ho <choice><orig>gittato</orig><reg>gettato</reg></choice> via il <term type="forma_letteraria" subtype="genere_letterario">libro</term>, perchè, qui, al
+                    <lb facs="#line_b21" n="21" />cuore, mi sentiva un vero <choice><orig>dolor</orig><reg>dolore</reg></choice> fisico; e dieci volte
+                    <lb facs="#line_b22" n="22" />l'ho ripreso, per quel medesimo senso di acre volontà
+                    <lb facs="#line_b23" n="23" />che spinge il ferito a tentare <choice><orig>coll'</orig><reg>con l'</reg></choice>unghia l'epidermide
+                    <lb facs="#line_b24" n="24" />d'una piaga non <choice><orig>peranco</orig><reg>ancora</reg></choice> cicatrizzata...
+                </p>
+                <metamark function="sectionDivider">*</metamark>
+                <p n="2">
+                    <lb facs="#line_b25" n="25" rend="line-indented"/>Vi condenso la favola.
+                    <lb facs="#line_b26" n="26" rend="line-indented"/><persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName> è una bella ragazza; un'operaia di <placeName type="real" ref="coverlessListPlace.xml#parigi">Parigi</placeName>,
+                    <lb facs="#line_b27" n="27" />una lavandaia. <persName type="fictional" ref="coverlessListPerson.xml#lantier">Lantier</persName> è anche lui un operaio; ma
+                    <lb facs="#line_b28" n="28" />un operaio vizioso il quale, essendo bello e ben fatto,
+                    <lb facs="#line_b29" n="29" />vive «de' suoi mezzi personali.» Seduce <persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName>,
+                    <lb facs="#line_b30" n="30" />le fa fare un paio di <choice><orig>figliuoli</orig><reg>figli</reg></choice>, <choice><orig>eppoi</orig><reg>e poi</reg></choice> l'abbandona.
+                    <lb facs="#line_b31" n="31" rend="line-indented"/>Sola, sprovveduta, senza risorse, questa donna
+                    <lb facs="#line_b32" n="32" />cerca un porto franco nel matrimonio, e diventa mo-
+                    <lb facs="#line_b33" n="33" />glie regolare d'un altro operaio certo <persName type="fictional" ref="coverlessListPerson.xml#couprau">Couprau</persName>, che
+                    <lb facs="#line_b34" n="34" />le vuole un bene dell'anima e che la tratta con una
+                    <lb facs="#line_b35" n="35" />squisitezza ed un affetto inenarrabili.
+                    <lb facs="#line_b36" n="36" rend="line-indented"/>Vuole sventura che <persName type="fictional" ref="coverlessListPerson.xml#couprau">Couprau</persName> <choice><orig>ammali</orig><reg>si ammali</reg></choice>. I pochi ri-
+                    <lb facs="#line_b37" n="37" />sparmi vanno in fumo: e quando l'ultimo scudo esce
+                    <lb facs="#line_b38" n="38" />dalla topaia dell'inferno, vi entra invece <persName type="fictional" ref="coverlessListPerson.xml#lantier">Lantier</persName>,
+                    <lb facs="#line_b39" n="39" />fiancheggiato di alcune centinaia di lire.
+                    <lb facs="#line_b40" n="40" rend="line-indented"/>— Vuoi che le godiamo insieme? dice lui alla sua
+                    <lb facs="#line_b41" n="41" />antica innamorata.
+                    <lb facs="#line_b42" n="42" rend="line-indented"/>La tentazione è più forte di quella problematica
+                    <lb facs="#line_b43" n="43" />virtù femminea di rappezzatura: <persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName> cede e ri-
+                    <lb facs="#line_b44" n="44" />torna quella che era prima: la ganza di <persName type="fictional" ref="coverlessListPerson.xml#lantier">Lantier</persName>.
+                    <lb facs="#line_b45" n="45" rend="line-indented"/>Ma, e il marito?
+                    <lb facs="#line_b46" n="46" rend="line-indented"/>Ah! <persName type="fictional" ref="coverlessListPerson.xml#couprau">Couprau</persName>, il marito, che è in convalescenza
+                    <lb facs="#line_b47" n="47" />ha bisogno di <choice><orig>mangiar</orig><reg>mangiare</reg></choice> bene e <choice><orig>ber</orig><reg>bere</reg></choice> meglio per «ri-
+                    <lb facs="#line_b48" n="48" />mettersi in forze». Motivo per cui accetta l'intervento
+                    <lb facs="#line_b49" n="49" />nel suo talamo dell'amante, cui domanda un solo cor-
+                    <lb facs="#line_b50" n="50" />rispettivo; quello di poter <choice><orig>ubbriacarsi</orig><reg>ubriacarsi</reg></choice> d'assenzio da
+                    <lb facs="#line_b51" n="51" />sera a mattina e da mattina a sera.
+                    <lb facs="#line_b52" n="52" rend="line-indented"/>Creata questa posizione orribile, il romanzo va
+                    <lb facs="#line_b53" n="53" />innanzi da sé.
+                    <lb facs="#line_b54" n="54" rend="line-indented"/><persName type="fictional" ref="coverlessListPerson.xml#couprau">Couprau</persName> beve alle spalle dell'amante di sua mo-
+                    <lb facs="#line_b55" n="55" />glie e gli fa da mezzano. <persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName> beve e corrompe
+                    <lb facs="#line_b56" n="56" />una sua ragazza di quattordici anni. <persName type="fictional" ref="coverlessListPerson.xml#lantier">Lantier</persName> beve,
+                    <lb facs="#line_b57" n="57" />ma si stanca alla perfine di <persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName> e fa sua la mo-
+                    <lb facs="#line_b58" n="58" />glie d'un vicino di casa.
+                    <lb facs="#line_b59" n="59" rend="line-indented"/>— Ma che cosa vuoi ch'io faccia senza di te? —
+                    <lb facs="#line_b60" n="60" />— gli grida un giorno <persName type="fictional" ref="coverlessListPerson.xml#gervasia">Gervasia</persName>.
+                    <lb facs="#line_b61" n="61" rend="line-indented"/>— Non hai di meglio — risponde lui — che ac-
+                    <lb facs="#line_b62" n="62" />cettare le profferte d'amore che con tanta insistenza
+                    <lb facs="#line_b63" n="63" />ti va facendo il monatto che sta su al terzo piano...
+                    <lb facs="#line_b64" n="64" rend="line-indented"/>E <persName type="fictional" ref="coverlessListPerson.xml#lantier">Lantier</persName> conduce nella stamberga del beccamorti
+                    <lb facs="#line_b65" n="65" />l'amorosa di cui vuole ad ogni costo disfarsi.
+                    <lb facs="#line_b66" n="66" rend="line-indented"/>Inutile aggiungere che le catastrofi del romanzo
+                    <lb facs="#line_b67" n="67" />vanno a svilupparsi nelle sale dell'ospedale ed in
+                    <lb facs="#line_b68" n="68" />quella della <placeName type="real" ref="coverlessListPlace.xml#morgue">Morgue</placeName>.
+                </p>
+                <metamark function="sectionDivider">*</metamark>
+            </div>
+        </body>
+    </text>
+</TEI>

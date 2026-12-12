@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<!DOCTYPE TEI SYSTEM "tei_all.dtd">
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader xml:lang="it">
+    <fileDesc>
+      <titleStmt>
+        <title>Verismo</title>
+        <respStmt>
+          <resp>Conversione TEI P5 a cura di</resp>
+          <name xml:id="VB">Valentina Bachi</name>
+        </respStmt>
+      </titleStmt>
+
+      <editionStmt>
+        <edition>Edizione Digitale 
+          <date when="2026-12">Dicembre 2026</date>
+        </edition>
+        <respStmt>
+          <resp>Digital edition project coordinated by</resp>
+          <name xml:id="DS">Daria Spampinato</name>
+          <name xml:id="ADS">Antonio Di Silvestro</name>
+        </respStmt>
+        <respStmt>
+          <resp>Encoding model by</resp>
+          <name xml:id="LM">Laura Mazzagufo</name>
+          <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+          <name xml:id="DB">Denise Bruno</name>
+        </respStmt>
+        <funder>NextGenerationEU</funder>
+        <funder>Ministero dell'Università e della Ricerca</funder>
+        <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+        <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+        <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+      </editionStmt>
+
+      <publicationStmt>
+        <publisher>Università di Pisa</publisher>
+        <pubPlace>Pisa</pubPlace>
+        <availability status="free">
+          <p>Opera ad accesso libero per scopi accademici e di ricerca.</p>
+        </availability>
+        <date when="2026">2026</date>
+        <idno type="filename">Farfalla_1879_10_10_Verismo.xml</idno>
+      </publicationStmt>
+
+      <sourceDesc>
+        <biblStruct>
+          <analytic>
+            <title level="a">Verismo</title>
+            <author ref="coverlessListPerson.xml#ignoto">Autore ignoto</author>
+          </analytic>
+          <monogr>
+            <title level="j" xml:id="laFarfalla">La Farfalla</title>
+            <editor role="founder">Angelo Sommaruga</editor>
+            <imprint>
+              <pubPlace ref="#milano">Milano</pubPlace>
+              <publisher ref="#org_laFarfalla">La Farfalla</publisher>
+              <date when="1879-09-07">7 Settembre 1879</date>
+            </imprint>
+            <biblScope unit="volume">10</biblScope>
+            <biblScope unit="issue">10</biblScope>
+            <biblScope unit="page">113</biblScope>
+          </monogr>
+        </biblStruct>
+
+        <!-- Descrizione fisica dettagliata basata sulla scheda editoriale -->
+        <msDesc>
+          <msIdentifier>
+            <repository>Biblioteca Universitaria</repository>
+            <idno>Farfalla_1879_0_10_10_113</idno>
+          </msIdentifier>
+          <physDesc>
+            <objectDesc form="periodical">
+              <supportDesc material="paper">
+                <support>
+                  <p>Pagina di giornale dell'Ottocento, stampa monocromatica su carta d'epoca disposta su due colonne verticali. Il foglio presenta lieve ingiallimento ai margini.</p>
+                </support>
+              </supportDesc>
+              <layoutDesc>
+                <layout columns="2">
+                  <p>Disposizione su due colonne separate da una linea di fede verticale continua. Presenza di fregi e linee divisorie orizzontali di separazione tra le sezioni.</p>
+                </layout>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc>
+              <handNote xml:id="h1" medium="pencil">Annotazioni manoscritte a matita nell'angolo superiore destro ("1879 113 (I)" e "113 B").</handNote>
+              <handNote xml:id="h2" medium="pencil">Segni di spunta / croci manoscritte a margine lungo la colonna di destra.</handNote>
+            </handDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <p>Rivista fondata a Cagliari il 27 febbraio 1876 da Angelo Sommaruga e trasferita a Milano dal 30 settembre 1877, dove ha assunto cadenza settimanale.</p>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <projectDesc>
+        <p>Documento codificato per l'esame universitario di "Codifica di testi" presso l'Università di Pisa.</p>
+      </projectDesc>
+      <editorialDecl>
+        <hyphenation>
+          <p>Tutti i trattini di sillabazione a fine riga sono stati conservati e marcati con attributi dedicati.</p>
+        </hyphenation>
+        <normalization >
+          <p>Il testo rispetta fedelmente le forme grafiche e la punteggiatura dell'originale a stampa.</p>
+        </normalization>
+        <punctuation >
+          <p>La punteggiatura originale è stata interamente mantenuta.</p>
+        </punctuation>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+
+  <facsimile>
+    <surface xml:id="surface_p113">
+      <graphic url="Farfalla_1879_0_10_10_113.tif" width="3361.666666px" height="5101.666666px" />
+      
+      <zone xml:id="zone_col1_block1" points="381,362 1671,346 347,2296 1698,2291" />
+      <zone xml:id="zone_col1_block2" points="369,2399 1684,2381 381,3164 1706,3150" />
+      <zone xml:id="zone_col1_block3" points="395,3276 1686,3254 379,4625 1663,4625" />
+      
+      <zone xml:id="zone_col2_block1" points="1731,351 3017,345 1747,2841 3074,2833" />
+      <zone xml:id="zone_col2_block2_graphic" points="2223,2868 2631,2867 2138,3367 2643,3358" />
+      <zone xml:id="zone_col2_block3" points="1754,3418 3045,3411 1763,4272 3063,4247" />
+      <zone xml:id="zone_col2_block4" points="1758,4333 3055,4332 1768,4608 3065,4598" />
+
+      <zone xml:id="line_head_1" ulx="1459" uly="229" lrx="1917" lry="231" />
+      <zone xml:id="line_head_2" ulx="2824" uly="234" lrx="2915" lry="234" />
+
+      <zone xml:id="line_1" ulx="485" uly="402" lrx="1667" lry="414" />
+      <zone xml:id="line_2" ulx="407" uly="478" lrx="1203" lry="478" />
+      <zone xml:id="line_3" ulx="479" uly="539" lrx="1664" lry="549" />
+      <zone xml:id="line_4" ulx="408" uly="612" lrx="641" lry="616" />
+      <zone xml:id="line_5" ulx="488" uly="670" lrx="1673" lry="678" />
+      <zone xml:id="line_6" ulx="407" uly="749" lrx="901" lry="749" />
+      <zone xml:id="line_7" ulx="491" uly="807" lrx="1673" lry="818" />
+      <zone xml:id="line_8" ulx="411" uly="875" lrx="1672" lry="884" />
+      <zone xml:id="line_9" ulx="413" uly="938" lrx="1671" lry="948" />
+      <zone xml:id="line_10" ulx="413" uly="1017" lrx="807" lry="1018" />
+      <zone xml:id="line_11" ulx="494" uly="1075" lrx="1675" lry="1080" />
+      <zone xml:id="line_12" ulx="413" uly="1141" lrx="1674" lry="1148" />
+      <zone xml:id="line_13" ulx="411" uly="1208" lrx="1677" lry="1216" />
+      <zone xml:id="line_14" ulx="409" uly="1280" lrx="902" lry="1280" />
+      <zone xml:id="line_15" ulx="490" uly="1340" lrx="1677" lry="1354" />
+      <zone xml:id="line_16" ulx="412" uly="1414" lrx="1050" lry="1418" />
+      <zone xml:id="line_17" ulx="494" uly="1473" lrx="1678" lry="1488" />
+      <zone xml:id="line_18" ulx="415" uly="1542" lrx="1677" lry="1556" />
+      <zone xml:id="line_19" ulx="417" uly="1610" lrx="1678" lry="1622" />
+      <zone xml:id="line_20" ulx="417" uly="1674" lrx="1677" lry="1688" />
+      <zone xml:id="line_21" ulx="419" uly="1747" lrx="1679" lry="1758" />
+      <zone xml:id="line_22" ulx="418" uly="1812" lrx="1677" lry="1824" />
+      <zone xml:id="line_23" ulx="421" uly="1880" lrx="1681" lry="1891" />
+      <zone xml:id="line_24" ulx="423" uly="1954" lrx="597" lry="1958" />
+      <zone xml:id="line_25" ulx="504" uly="2012" lrx="1687" lry="2019" />
+      <zone xml:id="line_26" ulx="427" uly="2088" lrx="987" lry="2091" />
+      <zone xml:id="line_27" ulx="512" uly="2146" lrx="1685" lry="2154" />
+      <zone xml:id="line_28" ulx="1215" uly="2240" lrx="1607" lry="2244" />
+
+      <zone xml:id="line_29" ulx="439" uly="2470" lrx="1690" lry="2485" />
+      <zone xml:id="line_30_ornament" ulx="873" uly="2575" lrx="1255" lry="2577" />
+      <zone xml:id="line_31" ulx="524" uly="2676" lrx="1697" lry="2690" />
+      <zone xml:id="line_32" ulx="439" uly="2739" lrx="1696" lry="2756" />
+      <zone xml:id="line_33" ulx="435" uly="2817" lrx="1106" lry="2819" />
+      <zone xml:id="line_34" ulx="519" uly="2900" lrx="1697" lry="2913" />
+      <zone xml:id="line_35" ulx="437" uly="2967" lrx="1699" lry="2983" />
+      <zone xml:id="line_36" ulx="435" uly="3037" lrx="1697" lry="3052" />
+      <zone xml:id="line_37" ulx="439" uly="3103" lrx="1598" lry="3113" />
+
+      <zone xml:id="line_38" ulx="615" uly="3353" lrx="1521" lry="3354" />
+      <zone xml:id="line_39_ornament" ulx="904" uly="3454" lrx="1231" lry="3454" />
+      <zone xml:id="line_40" ulx="413" uly="3565" lrx="1626" lry="3568" />
+      <zone xml:id="line_41" ulx="546" uly="3624" lrx="1664" lry="3630" />
+      <zone xml:id="line_42" ulx="461" uly="3686" lrx="1527" lry="3692" />
+      <zone xml:id="line_43" ulx="457" uly="3743" lrx="1639" lry="3751" />
+      <zone xml:id="line_44" ulx="411" uly="3844" lrx="1410" lry="3853" />
+      <zone xml:id="line_45" ulx="455" uly="3906" lrx="1406" lry="3914" />
+      <zone xml:id="line_46" ulx="459" uly="3968" lrx="1446" lry="3969" />
+      <zone xml:id="line_47" ulx="462" uly="4032" lrx="1483" lry="4032" />
+      <zone xml:id="line_48" ulx="411" uly="4125" lrx="1425" lry="4126" />
+      <zone xml:id="line_49" ulx="460" uly="4184" lrx="1642" lry="4193" />
+      <zone xml:id="line_50" ulx="460" uly="4246" lrx="1592" lry="4248" />
+      <zone xml:id="line_51" ulx="419" uly="4348" lrx="1303" lry="4350" />
+      <zone xml:id="line_52" ulx="465" uly="4404" lrx="1540" lry="4408" />
+      <zone xml:id="line_53" ulx="460" uly="4466" lrx="1449" lry="4467" />
+      <zone xml:id="line_54" ulx="1243" uly="4548" lrx="1625" lry="4557" />
+
+      <zone xml:id="line_55" ulx="1794" uly="439" lrx="2935" lry="446" />
+      <zone xml:id="line_56_ornament" ulx="2159" uly="548" lrx="2575" lry="554" />
+      <zone xml:id="line_57" ulx="1728" uly="648" lrx="3005" lry="650" />
+      <zone xml:id="line_58" ulx="1852" uly="716" lrx="3001" lry="719" />
+      <zone xml:id="line_59" ulx="1739" uly="783" lrx="3003" lry="789" />
+      <zone xml:id="line_60" ulx="1737" uly="850" lrx="3000" lry="857" />
+      <zone xml:id="line_61" ulx="1739" uly="918" lrx="2998" lry="926" />
+      <zone xml:id="line_62" ulx="1739" uly="983" lrx="3007" lry="996" />
+      <zone xml:id="line_63" ulx="1742" uly="1051" lrx="3005" lry="1059" />
+      <zone xml:id="line_64" ulx="1743" uly="1114" lrx="3005" lry="1125" />
+      <zone xml:id="line_65" ulx="1742" uly="1183" lrx="3000" lry="1191" />
+      <zone xml:id="line_66" ulx="1746" uly="1250" lrx="3010" lry="1261" />
+      <zone xml:id="line_67" ulx="1743" uly="1316" lrx="3006" lry="1328" />
+      <zone xml:id="line_68" ulx="1740" uly="1383" lrx="3009" lry="1393" />
+      <zone xml:id="line_69" ulx="1741" uly="1448" lrx="3010" lry="1453" />
+      <zone xml:id="line_70" ulx="1743" uly="1513" lrx="3005" lry="1525" />
+      <zone xml:id="line_71" ulx="1747" uly="1585" lrx="3014" lry="1588" />
+      <zone xml:id="line_72" ulx="1743" uly="1647" lrx="3002" lry="1658" />
+      <zone xml:id="line_73" ulx="1745" uly="1716" lrx="3012" lry="1727" />
+      <zone xml:id="line_74" ulx="1743" uly="1782" lrx="3015" lry="1791" />
+      <zone xml:id="line_75" ulx="1748" uly="1845" lrx="3020" lry="1859" />
+      <zone xml:id="line_76" ulx="1749" uly="1915" lrx="3021" lry="1927" />
+      <zone xml:id="line_77" ulx="1750" uly="1981" lrx="3014" lry="1991" />
+      <zone xml:id="line_78" ulx="1751" uly="2049" lrx="3015" lry="2057" />
+      <zone xml:id="line_79" ulx="1751" uly="2119" lrx="3020" lry="2129" />
+      <zone xml:id="line_80" ulx="1753" uly="2185" lrx="3022" lry="2193" />
+      <zone xml:id="line_81" ulx="1758" uly="2248" lrx="3027" lry="2260" />
+      <zone xml:id="line_82" ulx="1757" uly="2317" lrx="3019" lry="2326" />
+      <zone xml:id="line_83" ulx="1758" uly="2382" lrx="3028" lry="2393" />
+      <zone xml:id="line_84" ulx="1761" uly="2450" lrx="3032" lry="2460" />
+      <zone xml:id="line_85" ulx="1761" uly="2515" lrx="3026" lry="2524" />
+      <zone xml:id="line_86" ulx="1759" uly="2582" lrx="3024" lry="2591" />
+      <zone xml:id="line_87" ulx="1762" uly="2646" lrx="3033" lry="2656" />
+      <zone xml:id="line_88" ulx="1762" uly="2715" lrx="3027" lry="2724" />
+      <zone xml:id="line_89" ulx="1764" uly="2786" lrx="2065" lry="2792" />
+
+      <zone xml:id="line_90" ulx="1848" uly="3474" lrx="3028" lry="3476" />
+      <zone xml:id="line_91" ulx="1763" uly="3544" lrx="3030" lry="3546" />
+      <zone xml:id="line_92" ulx="1762" uly="3608" lrx="3030" lry="3611" />
+      <zone xml:id="line_93" ulx="1766" uly="3678" lrx="3023" lry="3682" />
+      <zone xml:id="line_94" ulx="1766" uly="3742" lrx="3026" lry="3745" />
+      <zone xml:id="line_95" ulx="1765" uly="3808" lrx="3036" lry="3812" />
+      <zone xml:id="line_96" ulx="1768" uly="3874" lrx="3030" lry="3876" />
+      <zone xml:id="line_97" ulx="1766" uly="3940" lrx="3024" lry="3942" />
+      <zone xml:id="line_98" ulx="1769" uly="4006" lrx="3031" lry="4010" />
+      <zone xml:id="line_99" ulx="1761" uly="4070" lrx="3030" lry="4074" />
+      <zone xml:id="line_100" ulx="1767" uly="4137" lrx="3035" lry="4144" />
+      <zone xml:id="line_101" ulx="1767" uly="4207" lrx="3029" lry="4210" />
+
+      <zone xml:id="line_102" ulx="1836" uly="4370" lrx="3039" lry="4372" />
+      <zone xml:id="line_103" ulx="1761" uly="4426" lrx="3045" lry="4432" />
+      <zone xml:id="line_104" ulx="1765" uly="4488" lrx="2227" lry="4496" />
+      <zone xml:id="line_105" ulx="1833" uly="4552" lrx="2740" lry="4559" />
+    </surface>
+  </facsimile>
+
+  <text>
+    <body>
+      <pb n="113" facs="#surface_p113" />
+
+      <fw type="catalog" place="top-right">
+        <add hand="#h1">1879 113 (I)</add>
+        <add hand="#h1">113 B</add>
+      </fw>
+
+      <fw type="header" facs="#line_head_1">LA FARFALLA</fw>
+      <fw type="pageNum" facs="#line_head_2">113</fw>
+
+      <div type="text">
+        <cb n="1" xml:id="col_1-p.113" />
+        <div type="section" facs="#zone_col1_block1">
+          <p xml:id="p_1" rend="first-line-indented">
+            <lb facs="#line_1" n="1" /><pc type="dash">—</pc>Ben tornato, caro marchese<pc type="ellipsis">.....</pc> State bene?
+            <lb facs="#line_2" n="2" />Che avete fatto? Siete caduto?
+          </p>
+          <p xml:id="p_2" rend="first-line-indented">
+            <lb facs="#line_3" n="3" /><pc type="dash">—</pc>Sì, da un legno<pc type="ellipsis">…</pc>mi rispose con un'occhiata
+            <lb facs="#line_4" n="4" />fulminea.
+          </p>
+          <p xml:id="p_3" rend="first-line-indented">
+            <lb facs="#line_5" n="5" />Sbagliava però, era un legno che invece era ca-
+            <lb break="no" facs="#line_6" n="6" />duto addosso a lui.
+          </p>
+          <p xml:id="p_4" rend="first-line-indented">
+            <lb facs="#line_7" n="7" /><pc type="dash">—</pc>Ho proprio piacere d'incontrarvi, continuò
+            <lb facs="#line_8" n="8" />in fretta. Scusate però se non mi trattengo<pc type="ellipsis">…..</pc> ma
+            <lb facs="#line_9" n="9" />sono aspettato<pc type="ellipsis">…</pc> da una persona che si spazienti-
+            <lb break="no" facs="#line_10" n="10" />sce facilmente<pc type="ellipsis">…</pc>
+          </p>
+          <p xml:id="p_5" rend="first-line-indented">
+            <lb facs="#line_11" n="11" /><pc type="dash">—</pc>Ah, non vi disturbate per me<pc type="ellipsis">...</pc> Conosco le
+            <lb facs="#line_12" n="12" />sue abitudini, gli risposi sorridendo. Ma se avrete
+            <lb facs="#line_13" n="13" />la precauzione di tenerla lontana dalle granate<pc type="ellipsis">…..</pc>
+            <lb facs="#line_14" n="14" />forse si modererà<pc type="ellipsis">…</pc>
+          </p>
+          <p xml:id="p_6" rend="first-line-indented">
+            <lb facs="#line_15" n="15" /><pc type="dash">—</pc>Signore, cosa volete dire? <pc type="ellipsis">…</pc> mi gridò <persName type="real" ref="coverlessListPerson.xml#deCardenas">De
+            <lb facs="#line_16" n="16" />Cardenas</persName> punto sul viso.
+          </p>
+          <p xml:id="p_7" rend="first-line-indented">
+            <lb facs="#line_17" n="17" /><pc type="dash">—</pc>Nulla<pc type="ellipsis">…</pc> Quello che ho detto<pc type="ellipsis">…</pc> Via, via, si-
+            <lb break="no" facs="#line_18" n="18" />gnor <persName ref="coverlesslistPerson.xml#deCardenas">de Cardenas</persName>, affrettatevi; tardare, lo so per
+            <lb facs="#line_19" n="19" />esperienza, potrebbe esser pericoloso<pc type="ellipsis">…</pc> Non vi adon-
+            <lb break="no" facs="#line_20" n="20" />tate non mi fate gli occhiacci<pc type="ellipsis">…</pc> Santo Dio, voi
+            <lb facs="#line_21" n="21" />avete un sistema per perdere, io ne ho uno per
+            <lb facs="#line_22" n="22" />donare. In verità questa volta trovo preferibile il
+            <lb facs="#line_23" n="23" />mio<pc type="ellipsis">…</pc> Buona sera, marchese. Non vi trattenete per
+            <lb facs="#line_24" n="24" />carità!
+          </p>
+          <p xml:id="p_8" rend="first-line-indented">
+            <lb facs="#line_25" n="25" />E così dicendo lo lasciai, con un sorriso di pro-
+            <lb break="no" facs="#line_26" n="26" />fonda commiserazione.
+          </p>
+          <p xml:id="p_9" rend="first-line-indented">
+            <lb facs="#line_27" n="27" />Disgraziato, non ha altro scampo che la fuga!
+          </p>
+          <byline>
+            <lb facs="#line_28" n="28" /><persName ref="coverlessListPerson.xml#n_Corazzini"><hi rend="italic">N. Corazzini.</hi></persName>
+          </byline>
+        </div>
+
+        <milestone unit="rule" rend="line" />
+
+        <div type="section" facs="#zone_col1_block2">
+          <head>
+            <lb facs="#line_29" n="29" />FLORILEGIO DELLA FARFALLA
+          </head>
+          <figure facs="#line_30_ornament" type="ornament" />
+          <p xml:id="p_10" rend="italic first-line-indented" >
+            <lb facs="#line_31" n="30" />È aperto il concorso al volume 3.º, carta, tipi
+            <lb facs="#line_32" n="31" />e formato degli antecedenti, su questo soggetto:
+            <lb facs="#line_33" n="32" /><title>Fisiologia dell'adulterio</title>.
+          </p>
+          <p xml:id="p_11" rend="italic first-line-indented">
+            <lb facs="#line_34" n="33" />Presentare il manoscritto al Consiglio dei Tre
+            <lb facs="#line_35" n="34" />prima del 31 ottobre. Il lavoro prescelto sarà pre-
+            <lb break="no" facs="#line_36" n="35" />miato con una corona di fiori d'arancio, con un
+            <lb facs="#line_37" n="36" />biglietto da cento lire, ed una buona réclame.
+          </p>
+        </div>
+
+        <milestone unit="rule" rend="line" />
+
+        <div type="poem" xml:lang="fr" facs="#zone_col1_block3">
+          <head facs="#line_38" rend="gothic">
+            <lb facs="#line_38" n="37" />À une demoiselle allemande
+          </head>
+          <figure facs="#line_39_ornament" type="ornament" />
+          <lg type="stanza">
+            <l><lb facs="#line_40" n="38" /><hi rend="dropcap" n="2">P</hi>ourquoi ne viens-tu pas, pourquoi donc, ma chérie,</l>
+            <l><lb facs="#line_41" n="39" />Toi dont j'entends encor les pleurs et le serment?</l>
+            <l><lb facs="#line_42" n="40" />N'as-tu donc entendu que c'est moi qui supplie,</l>
+            <l><lb facs="#line_43" n="41" />Que c'est mon cœur brisé qui t'appelle en pleurant?</l>
+          </lg>
+          <lg type="stanza">
+            <l><lb facs="#line_44" n="42" />Serait-ce qu'en <placeName type="real" ref="coverlessListPlace.xml#autriche">Autriche</placeName> on oublie aisément?</l>
+            <l><lb facs="#line_45" n="43" />Ou, Madame, avec moi jouait la comédie?</l>
+            <l><lb facs="#line_46" n="44" />Ou peut-être <persName type="real" ref="coverlessListPerson.xml#sophie">Sophie</persName>, être doux et charmant,</l>
+            <l><lb facs="#line_47" n="45" />N'était-elle qu'un rêve ou bien qu'une utopie?</l>
+          </lg>
+          <lg type="stanza">
+            <l><lb facs="#line_48" n="46" />Si ma belle santé du moins n'était pas morte</l>
+            <l><lb facs="#line_49" n="47" />Oh! je serais moins lâche et dirais: que m'importe?</l>
+            <l><lb facs="#line_50" n="48" />Mais je suis malheureux, mais je m'efforce en vain</l>
+          </lg>
+          <lg type="stanza">
+            <l><lb facs="#line_51" n="49" />Et demande, éperdu, à l'azur, à la terre</l>
+            <l><lb facs="#line_52" n="50" />La seule aumône, hélas! qui reste à ma misère:</l>
+            <l><lb facs="#line_53" n="51" />Haleine de ta bouche ou papier de ta main.</l>
+          </lg>
+          <byline>
+            <lb facs="#line_54" n="52" /><persName type="real" ref="coverlessListPerson.xml#filippoTurati"><hi rend="italic">Filippo Turati.</hi></persName>
+          </byline>
+        </div>
+
+        <!-- COLONNA 2 -->
+        <cb n="2" xml:id="col_2-p.113" />
+
+        <div type="article" facs="#zone_col2_block1">
+          <head facs="#line_55" rend="large">
+            <lb facs="#line_55" n="53" />VERISMO <ref target="#note_asterisk"><pc type="asterisk">*)</pc></ref>
+          </head>
+          <figure facs="#line_56_ornament" type="ornament" />
+          <p xml:id="p_12" >
+            <lb facs="#line_57" n="54" /><hi rend="dropcap" n="2">N</hi>oi dobbiamo dunque lavare i fogli dei nostri
+            <lb facs="#line_58" n="55" />libri d'olio di cedro, e profumarli di scorza di
+            <lb facs="#line_59" n="56" />limone, come anticamente facevasi delle pergamene
+            <lb facs="#line_60" n="57" />e dei papiri per preservarli dalla corruzione. Ma
+            <lb facs="#line_61" n="58" />siamo corrotti noi, o le cose nostre? E siete pro-
+            <lb break="no" facs="#line_62" n="59" />prio voi che la fotografia dell'ingenua natura scon-
+            <lb break="no" facs="#line_63" n="60" />ciate col nome di <hi rend="italic">corruzione</hi>? <add hand="#h2" place="right"><g type="cross" /></add> Io non ammetto
+            <lb facs="#line_64" n="61" />un'impurità preconcetta, aborigena. 
+            <quote>«Parmi che le
+            <lb facs="#line_65" n="62" />cose non siano per sé medesime né pure, né im-
+            <lb break="no" facs="#line_66" n="63" />pure. Non posso concepire alcuna qualità inerente
+            <lb facs="#line_67" n="64" />al soggetto che possa renderle tali. La melma non
+            <lb facs="#line_68" n="65" />ci sembra sudicia che per la ragione ch’essa ferisce
+            <lb facs="#line_69" n="66" />la nostra vista od alcun altro dei nostri sensi, ma
+            <lb facs="#line_70" n="67" />non è punto più sporca dell’oro o del diamante<pc type="ellipsis">….</pc> <add hand="#h2" place="right"><g type="cross" /></add>
+            <lb facs="#line_71" n="68" />I sensi devono essere i soli giudici della purità o
+            <lb facs="#line_72" n="69" />dell'impurità delle cose <ref target="#note_double_asterisk"><pc type="asterisk">**)</pc></ref>.»</quote> E se il nostro olfatto,
+            <lb facs="#line_73" n="70" />educato al vagabondaggio degli <hi xml:lang="fr" rend="italic">estaminet</hi>, dei sa-
+            <lb break="no" facs="#line_74" n="71" />lotti e delle bettole; esperto del gelsomino dei <hi xml:lang="fr" rend="italic">bou-
+            <lb break="no" facs="#line_75" n="72" />doir</hi>, e del basilico fiorente nei cocci del sesto da-
+            <lb break="no" facs="#line_76" n="73" />vanzale; se il naso nostro enciclopedico non s'ar-
+            <lb break="no" facs="#line_77" n="74" />riccia a certi odori che fanno fremere e starnutare
+            <lb facs="#line_78" n="75" />d'indignazione il vostro naso esclusivo; <add hand="#h2" place="right"><g type="cross" /></add> se le no-
+            <lb break="no" facs="#line_79" n="76" />stre mani sono mani anatomiche, mentre voi non
+            <lb facs="#line_80" n="77" />deponete mai i guanti che per buttarceli al viso dopo
+            <lb facs="#line_81" n="78" />sputato; se noi siamo curiosi di tutto vedere e sa-
+            <lb break="no" facs="#line_82" n="79" />pere, mentre voi non volete vedere che i vostri co-
+            <lb break="no" facs="#line_83" n="80" />modi, e sapere i vostri elogi; <add hand="#h2" place="right"><g type="cross" /></add> se noi siamo ineso-
+            <lb break="no" facs="#line_84" n="81" />rabili nello scrutinio dell'universo, mentre voi lo
+            <lb facs="#line_85" n="82" />siete nell'esazione del fitto, gusto per gusto, idea-
+            <lb break="no" facs="#line_86" n="83" />listi, è questione di maggioranza. <hi rend="italic" xml:lang="la">Non est dispu-
+            <lb break="no" facs="#line_87" n="84" />tandum</hi>. Io sono ottimista in questa faccenda, e
+            <lb facs="#line_88" n="85" />credo che d’<hi rend="italic">impuro</hi> non vi sia che qualche <hi rend="italic">S</hi> nella
+            <lb facs="#line_89" n="86" />grammatica.
+          </p>
+
+          <figure facs="#zone_col2_block2_graphic">
+            <graphic url="vignetta.tif" />
+            <figDesc>Vignetta raffigurante una figura intera di un uomo panciuto di profilo verso sinistra, vestito con abito a falde scuro, calzoni aderenti e scarpe con fibbia, con il braccio proteso in avanti e l'altro dietro la schiena.</figDesc>
+          </figure>
+
+        </div>
+
+        
+
+        <div type="section" facs="#zone_col2_block3">
+        <p xml:id="p_13" rend="first-line-indented">
+            <lb facs="#line_90" n="87" />Voi avete il vezzo di volervi ad ogni costo in-
+            <lb break="no" facs="#line_91" n="88" />nocenti, di vantarvi custodi del candore inviolato
+            <lb facs="#line_92" n="89" />e del senso comune, invocando sopra di noi com-
+            <lb break="no" facs="#line_93" n="90" />passione od esecrazione, a vostro talento, per un
+            <lb facs="#line_94" n="91" />verso, per una riga di puntini, per una strofa che
+            <lb facs="#line_95" n="92" />danzi nuda come le Grazie del <persName type="real" ref="coverlessListPerson.xml#canova">Canova</persName>. Avete
+            <lb facs="#line_96" n="93" />piantato bravi piuoli e palafitte per separare dalla
+            <lb facs="#line_97" n="94" />convivenza letteraria la torma delle parole plebee,
+            <lb facs="#line_98" n="95" />o soggette ad albinaggio, dei vocaboli e delle cose
+            <lb facs="#line_99" n="96" />che richiamano idee non passate al colatoio della
+            <lb facs="#line_100" n="97" />mondizia cachettica. Guai se una voce, dalla na-
+            <lb break="no" facs="#line_101" n="98" />scita frequente sul trivio, vi tocca l'incudine delle
+          </p>
+        </div>
+
+        <milestone unit="rule" rend="line" />
+
+        <div type="notes" facs="#zone_col2_block4">
+          <note xml:id="note_asterisk" n="*">
+            <lb facs="#line_102" n="99" /><pc type="asterisk">*)</pc> Dal volume così intitolato di un <hi rend="italic">Lepidottero in aspet-
+            <lb break="no" facs="#line_103" n="100" />tativa</hi>, edito da <orgName type="publisher" ref="coverlessListOrganization.xml#bignami">C. Bignami e C.</orgName> (Vol. 1 del <title><hi rend="italic">Florilegio
+            <lb facs="#line_104" n="101" />della Farfalla</hi></title>, L. 1).
+          </note>
+          <note xml:id="note_double_asterisk" n="**">
+            <lb facs="#line_105" n="102" /><pc type="asterisk">**)</pc> <persName type="real" ref="coverlessListPerson.xml#montesquieu"><hi rend="small-caps">MONTESQUIEU</hi></persName>, <title ref="coverlessListWork.xml#lettresPersanes"><hi rend="italic">Lettres Persanes</hi></title>, XVIII.
+          </note>
+        </div>
+
+      </div>
+    </body>
+  </text>
+</TEI>

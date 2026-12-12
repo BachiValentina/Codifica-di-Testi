@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Utilizzare puntatori, note, liste, glossario e marcatori TEI -->
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <text>
+        <body>
+            <div type="sezione_arte">
+
+                <head>La storia dell'arte</head>
+
+                <p>
+                    Il famoso pittore <name type="person">Leonardo da Vinci</name>
+                    ha realizzato numerose opere importanti.
+                    Durante il suo soggiorno a
+                    <rs type="place">Firenze</rs>, ha sviluppato
+                    nuove tecniche artistiche.
+                    La sua opera più conosciuta è la
+                    <name type="artwork">Gioconda</name>
+                    <note place="bottom">Il dipinto è conservato al Museo del Louvre di Parigi.</note>.
+                    Per conoscere altre opere è possibile visitare il sito
+                    <ptr target="https://www.uffizi.it/"/>,
+                    dove si trovano informazioni sulla
+                    <term ref="#rinascimento">pittura rinascimentale</term>.
+                </p>
+
+                <p>
+                    Un altro importante artista è
+                    <name type="person">Michelangelo Buonarroti</name>,
+                    autore di numerose sculture e dipinti.
+                    La sua opera <name type="artwork">David</name>
+                    rappresenta uno dei maggiori esempi di
+                    <term ref="#scultura">scultura</term>.
+                    L'artista lavorò anche nella
+                    <rs type="place">Cappella Sistina</rs>,
+                    realizzando celebri affreschi
+                    <note place="foot">La Cappella Sistina si trova nella Città del Vaticano.</note>.
+                </p>
+
+                <list type="bulleted">
+                    <head>Caratteristiche del Rinascimento</head>
+                    <item>Studio della prospettiva</item>
+                    <item>Attenzione alle proporzioni del corpo umano</item>
+                    <item>Utilizzo di nuove tecniche pittoriche</item>
+                    <item>Riscoperta della cultura classica</item>
+                </list>
+
+                <list type="gloss">
+                    <head>Glossario artistico</head>
+
+                    <label xml:id="rinascimento">Rinascimento</label>
+                    <item>
+                        <gloss>Periodo storico e culturale caratterizzato dalla rinascita delle arti e della cultura classica.</gloss>
+                    </item>
+
+                    <label xml:id="scultura">Scultura</label>
+                    <item>
+                        <gloss>Arte di realizzare opere tridimensionali utilizzando materiali come marmo, legno e bronzo.</gloss>
+                    </item>
+
+                    <label xml:id="affresco">Affresco</label>
+                    <item>
+                        <gloss>Tecnica pittorica realizzata su intonaco ancora fresco.</gloss>
+                    </item>
+                </list>
+
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="stile_farfalla.xsl"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+
+    <teiHeader>
+
+        <fileDesc>
+
+            <titleStmt>
+                <title>Lista di entità nominate per i testi codificati in COVerLeSS: le opere e le pubblicazioni</title>
+
+                <respStmt>
+                    <resp>Conversione TEI P5 a cura di</resp>
+                    <name xml:id="VB">Valentina Bachi</name>
+                </respStmt>
+            </titleStmt>
+
+            <editionStmt>
+                <edition n="1">Digital edition - <date when="2026-06">June 2026</date></edition>
+
+                <respStmt>
+                    <resp>Digital edition project coordinated by</resp>
+                    <name xml:id="DS">Daria Spampinato</name>
+                    <name xml:id="ADS">Antonio Di Silvestro</name>
+                </respStmt>
+
+                <respStmt>
+                    <resp>Encoding model by</resp>
+                    <name resp="#DS">Daria Spampinato</name>
+                    <name xml:id="LM">Laura Mazzagufo</name>
+                    <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+                    <name xml:id="DB">Denise Bruno</name>
+                </respStmt>
+
+                <funder>NextGenerationEU</funder>
+                <funder>Ministero dell'Università e della Ricerca</funder>
+                <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+                <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+                <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+
+            </editionStmt>
+
+            <publicationStmt>
+
+                <authority ref="coverlessListOrganization.xml#ISTC">
+                    CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche
+                </authority>
+
+                <authority ref="coverlessListOrganization.xml#UniCT">
+                    Università di Catania
+                </authority>
+
+                <date when="2025">2025</date>
+
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">
+                        CC BY-NC 4.0
+                    </licence>
+                </availability>
+
+                <idno type="filename">coverlessListWork.xml</idno>
+
+            </publicationStmt>
+
+            <sourceDesc>
+
+                <listBibl xml:id="indice_opere">
+
+                    <!-- Lettres persanes -->
+
+                    <bibl xml:id="lettresPersanes" type="book">
+
+                        <title level="m">Lettres persanes</title>
+
+                        <author ref="coverlessListPerson.xml#montesquieu">
+                            Montesquieu
+                        </author>
+
+                        <date when="1721">1721</date>
+
+                        <note source="https://catalogue.bnf.fr/ark:/12148/cb30970401t">
+                            <p>
+                                Romanzo epistolare dello scrittore e filosofo
+                                francese Charles-Louis de Secondat, barone
+                                di La Brède e di Montesquieu, pubblicato
+                                per la prima volta nel 1721. L'opera si presenta sotto forma di una
+                                raccolta di lettere immaginarie scambiate
+                                principalmente tra due viaggiatori persiani,
+                                Usbek e Rica, durante il loro soggiorno
+                                in Europa, e i loro corrispondenti rimasti
+                                in Persia.
+
+                                Attraverso lo sguardo dei protagonisti,
+                                Montesquieu costruisce una rappresentazione
+                                critica della società francese ed europea
+                                del primo Settecento, affrontando temi
+                                quali i costumi, la religione, la politica,
+                                il potere, la libertà e le istituzioni
+                                sociali. L'espediente dello sguardo straniero
+                                consente all'autore di mettere in discussione
+                                le convenzioni della società occidentale,
+                                evidenziandone contraddizioni e paradossi.
+
+                                La prima edizione apparve anonimamente
+                                nel 1721. La Bibliothèque nationale de France
+                                registra l'edizione pubblicata ad Amsterdam
+                                da P. Brunel in due volumi.
+                            </p>
+                        </note>
+
+                    </bibl>
+
+
+                    <!-- Aurora Boreale -->
+
+                    <bibl xml:id="auroraBoreale" type="periodical">
+
+                        <title level="j">Aurora Boreale</title>
+
+                        <note>
+                            <p>
+                                Periodico menzionato nella pagina 65
+                                della trascrizione, al quale viene rivolto
+                                un fraterno saluto. La presenza del titolo costituisce
+                                un riferimento alla stampa periodica
+                                e alla rete di rapporti culturali
+                                e redazionali che emerge dal testo.
+                            </p>
+                        </note>
+
+                    </bibl>
+
+
+                    <!-- Les Rougon-Macquart -->
+
+                    <bibl xml:id="rougonMacquart" type="work">
+
+                        <title level="m">
+                            Les Rougon-Macquart
+                        </title>
+
+                        <author ref="coverlessListPerson.xml#emilioZola">
+                            Émile Zola
+                        </author>
+
+                        <date from="1871" to="1893">1871-1893</date>
+
+                        <note source="https://catalogue.bnf.fr/ark:/12148/cb11939812v">
+                            <p>
+                                Grande ciclo narrativo dello scrittore
+                                francese Émile Zola, concepito come
+                                una storia naturale e sociale di una famiglia
+                                durante il Secondo Impero francese.
+
+                                Il progetto letterario si sviluppa
+                                attraverso venti romanzi, pubblicati
+                                tra il 1871 e il 1893, che ricostruiscono
+                                le vicende di diverse generazioni
+                                delle famiglie Rougon e Macquart.
+
+                                Attraverso la rappresentazione
+                                delle vicende individuali e familiari,
+                                Zola intende analizzare il rapporto
+                                tra ereditarietà, ambiente sociale
+                                e condizioni storiche, applicando
+                                alla narrativa i principi
+                                del Naturalismo.
+
+                                Il ciclo comprende opere fondamentali
+                                della produzione zoliana, tra cui
+                                La Fortune des Rougon, L'Assommoir,
+                                Nana, Germinal, Au Bonheur des Dames,
+                                La Terre, La Bête humaine
+                                e Le Docteur Pascal.
+
+                                La conclusione del progetto narrativo
+                                coincide con la pubblicazione
+                                di Le Docteur Pascal nel 1893,
+                                romanzo che chiude la ricostruzione
+                                delle vicende della famiglia.
+
+                                L'opera rappresenta uno dei più
+                                importanti esempi della narrativa
+                                naturalista europea dell'Ottocento.
+                            </p>
+                        </note>
+
+                    </bibl>
+
+                    <!-- L'Assommoir -->
+
+                    <bibl xml:id="assommoir" type="monograph">
+
+                        <title level="m">L'Assommoir</title>
+
+                        <note>
+                            <p>
+                                Romanzo di Émile Zola, settimo volume del ciclo
+                                Les Rougon-Macquart, pubblicato in volume a Parigi
+                                nel 1877 presso Charpentier. Oggetto della recensione
+                                ospitata nella rubrica «Bibliografia» de La Farfalla,
+                                l'opera suscitò un intenso dibattito critico per la crudezza
+                                con cui rappresenta il degrado sociale e l'alcolismo nei quartieri
+                                popolari parigini.
+                            </p>
+                        </note>
+
+                    </bibl>
+
+                </listBibl>
+
+            </sourceDesc>
+
+        </fileDesc>
+
+    </teiHeader>
+
+    <text>
+
+        <body>
+
+            <p>
+                Questo file contiene la lista delle opere letterarie,
+                dei cicli narrativi e delle pubblicazioni periodiche
+                identificate nei testi codificati per il progetto
+                COVerLeSS.
+            </p>
+
+        </body>
+
+    </text>
+
+</TEI>
